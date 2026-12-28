@@ -1,14 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <link rel="preload" as="image" href="/content/BG1.jpg">
-
     <!-- Basic Meta Tags -->
     <link rel="canonical" href="https://dagurkhafinedining.com/contact">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="format-detection" content="telephone=no">
     <title>Contact Us - Da Gurkha, Liverpool</title>
+    <meta name="theme-color" content="#e6e4dc">
+    <link rel="preload" as="font" type="font/woff2" href="/font-family/Newsreader.woff2" crossorigin>
+    <link rel="stylesheet" href="home.css">
     <link rel="stylesheet" href="contact.css">
     <link rel="icon" href="/content/fav-ico.ico" type="image/x-icon">
   
@@ -46,189 +47,124 @@
     <!-- Load reCAPTCHA v2 script -->
     <script src="https://www.google.com/recaptcha/api.js" async defer></script>
   </head>
-  <body>
-    <div id="loadingOverlay">
-      <div class="spinner"></div>
-    </div>
-    
-    <!-- Header -->
-    <header>
-      <a href="/contact" class="hidden-link">
-        <img class="momo-sticker" src="/content/logo.svg" alt="Logo" style="width: 65px;">
-      </a>
-      <nav>
-        <a href="/">Home</a>
-        <a href="/menu">Menu</a>
-        <a href="/contact">Contact</a>
-      </nav>
-      <div class="media">
-        <a href="https://www.facebook.com/profile.php?id=61563020801861" target="_blank">
-          <img src="/content/facebook.png" alt="Facebook" width="30px">
-        </a>
-        <a href="https://www.instagram.com/gurkhasliverpool/" target="_blank">
-          <img src="/content/instagram.png" alt="Instagram" width="30px">
-        </a>
-      </div>
-      <!-- Mobile Menu Icon (visible only on smaller screens) -->
-      <div class="menu-icon">
-        <img src="/content/more.png" alt="Menu Icon" style="width:30px;">
-      </div>
-    </header>
-    
-    <!-- Navigation Overlay (hidden by default) -->
-    <div class="nav-overlay">
-      <span class="close-btn">&times;</span>
-      <nav>
-        <a href="/public/delivery.html" class="hidden-link">
-          <img class="cannoli-sticker" src="/content/drop.ico.svg" alt="Cannoli" style="width: 75px;">
-        </a>
-        <a href="/">Home</a>
-        <a href="/menu">Menu</a>
-        <a href="/contact">Contact</a>
-      </nav>
-    </div>
-    
-    <!-- Contact Section -->
-    <section class="contact-section">
-      <!-- Left Side: Contact Info -->
-      <div class="contact-info">
-        <div class="contact-info-text">
-          <h2>Contact Info</h2>
-          <p>
-            <strong>Address:</strong>
-            <a href="https://www.google.com/maps/place/114+South+Rd,+Waterloo,+Liverpool+L22+0ND" target="_blank">
-              114 South Rd, Waterloo,<br>
-              Liverpool L22 0ND
-            </a>
-          </p>
-          <p><strong>Phone:</strong> <a href="tel:0151 949 0312">0151 949 0312</a></p>
-          <p><strong>Email:</strong> <a href="mailto:dagurkhafinedining@gmail.com">dagurkhafinedining@gmail.com</a></p>
-          <p><strong>Opening Hours:</strong></p>
-          <p>Tuesday to Sunday: 4 pm - 10 pm</p>
-          <p>Monday: Closed</p>
+<body class="inner">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <main id="main">
+    <div class="sheet front">
+      <header class="wrap">
+        <nav aria-label="Main">
+          <a href="/">Home</a>
+          <a href="/menu">Menu</a>
+          <a href="/contact" aria-current="page">Contact</a>
+          <a class="nav-phone" href="tel:+441519490312">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 3h4l2 5-3 2a16 16 0 0 0 7 7l2-3 5 2v4a2 2 0 0 1-2 2C10 21 3 14 2 5a2 2 0 0 1 2-2Z"/></svg>
+            0151 949 0312
+          </a>
+          <a class="nav-book" href="/contact#booking">Book a table</a>
+        </nav>
+        <div class="masthead">
+          <span class="ear ear-logo"><span class="knives" aria-hidden="true"></span></span>
+          <a class="name" href="/">Da Gurkha</a>
+          <p class="ear ear-open"><strong data-status>Dine in with us</strong> <span data-open>Tuesday to Sunday</span></p>
         </div>
-        <div class="map-container">
-          <iframe 
-            src="https://www.google.com/maps?q=Da+Gurkha+Fine+Dining,+114+South+Rd,+Waterloo,+Liverpool+L22+0ND&output=embed" 
-            style="border:0;" 
-            allowfullscreen="" 
-            loading="eager">
-          </iframe>
+        <p class="dateline">
+          <span>114 South Road, Waterloo</span>
+          <span>Open Tuesday to Sunday, 16:00 to 22:00</span>
+          <time data-today>Closed on Mondays</time>
+        </p>
+      </header>
+
+      <div class="wrap contact-columns">
+        <div class="contact-info">
+          <h1>Book a table or write to us</h1>
+          <p class="intro">Send your booking here and we will get back to you. For tonight, or for a big group, it is quicker to call.</p>
+          <dl class="facts">
+            <div><dt>Phone</dt><dd><a href="tel:+441519490312">0151 949 0312</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:dagurkhafinedining@gmail.com">dagurkhafinedining@gmail.com</a></dd></div>
+            <div><dt>Tuesday to Sunday</dt><dd>16:00 to 22:00</dd></div>
+            <div><dt>Monday</dt><dd>Closed</dd></div>
+          </dl>
+          <div class="print"><img src="/content/home/tables.webp" alt="Tables set for dinner" width="1000" height="626"></div>
         </div>
-      </div>
-      
-      <!-- Right Side: Contact Forms -->
-      <div class="contact-form">
-        <h2>Get In Touch</h2>
-        
-        <!-- Form Toggle Buttons -->
-        <div class="form-toggle">
-          <button type="button" class="toggle-btn active" data-form="message">Send Message</button>
-          <button type="button" class="toggle-btn" data-form="booking">Book a Table</button>
-        </div>
-        
-        <!-- MESSAGE FORM -->
-        <form action="/contact" method="post" id="messageForm" class="active-form">
-          <!-- Honeypot fields for spam bot prevention -->
-          <input type="text" name="hp_field1" class="hp-field" tabindex="-1" autocomplete="off">
-          <input type="text" name="hp_field2" class="hp-field" tabindex="-1" autocomplete="off">
-          
-          <div class="form-group">
-            <label for="m-name">Name</label>
-            <input type="text" id="m-name" name="name" required>
+
+        <div class="coupon contact-form">
+          <svg class="scissors" viewBox="0 0 40 22" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.7"><ellipse cx="6.2" cy="5.2" rx="4.6" ry="3.5" transform="rotate(18 6.2 5.2)"/><ellipse cx="6.2" cy="16.8" rx="4.6" ry="3.5" transform="rotate(-18 6.2 16.8)"/></g><path fill="currentColor" d="M10 5.6 17.6 9 38.6 13.6C36.4 15 33 14.8 30 14L16.4 11.2 9.4 7.8Z"/><path fill="currentColor" d="M10 16.4 17.6 13 38.6 8.4C36.4 7 33 7.2 30 8L16.4 10.8 9.4 14.2Z"/></svg>
+          <div class="choose">
+            <button type="button" data-form="booking" aria-pressed="true">Book a table</button>
+            <button type="button" data-form="message" aria-pressed="false">Send a message</button>
           </div>
-          <div class="form-group">
-            <label for="m-email">Email</label>
-            <input type="email" id="m-email" name="email" required>
-          </div>
-          <div class="form-group">
-            <label for="m-message">Message</label>
-            <textarea id="m-message" name="message" rows="8" required></textarea>
-          </div>
-          <input type="hidden" name="form_type" value="message">
-          
-          <!-- reCAPTCHA widget (Message Form) -->
-          <div class="g-recaptcha" data-sitekey="6LfvMvIqAAAAAMdvKSCV9Xew7w8oVeOQKNzs0bfp" data-theme="dark"></div>
-          <br>
-          <button type="submit" class="button">Send Message</button>
-        </form>
-        
-        <!-- BOOKING FORM -->
-        <form action="/contact" method="post" id="bookingForm" class="hidden-form">
-          <!-- Honeypot fields for spam bot prevention -->
-          <input type="text" name="hp_field1" class="hp-field" tabindex="-1" autocomplete="off">
-          <input type="text" name="hp_field2" class="hp-field" tabindex="-1" autocomplete="off">
-          
-          <div class="form-group">
-            <label for="b-name">Name</label>
-            <input type="text" id="b-name" name="name" required>
-          </div>
-          <div class="form-group">
-            <label for="b-email">Email</label>
-            <input type="email" id="b-email" name="email" required>
-          </div>
-          <div class="form-group">
-            <label for="b-phone">Phone Number</label>
-            <input type="tel" id="b-phone" name="phone" pattern="[0-9+\s\-()]{7,}" required>
+
+          <form action="/contact" method="post" id="bookingForm">
+            <!-- Honeypot fields for spam bot prevention -->
+            <input type="text" name="hp_field1" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <input type="text" name="hp_field2" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <input type="hidden" name="form_type" value="booking">
+            <div class="fields">
+              <label for="date">Date<input type="date" id="date" name="date" required></label>
+              <label for="time">Time<select id="time" name="time" required><option>16:00</option><option>16:15</option><option>16:30</option><option>16:45</option><option>17:00</option><option>17:15</option><option>17:30</option><option>17:45</option><option>18:00</option><option>18:15</option><option>18:30</option><option>18:45</option><option selected>19:00</option><option>19:15</option><option>19:30</option><option>19:45</option><option>20:00</option><option>20:15</option><option>20:30</option><option>20:45</option><option>21:00</option><option>21:15</option><option>21:30</option><option>21:45</option><option>22:00</option></select></label>
+              <label for="people">People<input type="number" id="people" name="people" min="1" max="20" value="2" required></label>
+              <label class="wide" for="b-name">Name<input type="text" id="b-name" name="name" autocomplete="name" required></label>
+              <label class="wide" for="b-phone">Phone number<input type="tel" id="b-phone" name="phone" pattern="[0-9+\s\-\(\)]{7,}" title="At least 7 digits" autocomplete="tel" required></label>
+              <label class="wide" for="b-email">Email<input type="email" id="b-email" name="email" autocomplete="email" required></label>
             </div>
-          <div class="form-group">
-            <label for="people">Number of People</label>
-            <input type="number" id="people" name="people" min="1" required>
-          </div>
-          <div class="form-group">
-            <label for="date">Date</label>
-            <input type="date" id="date" name="date" required style="width:100%; text-align: left">
-          </div>
-          <div class="form-group">
-            <label for="time">Time</label>
-            <div class="select-wrapper">
-              <select id="time" name="time" required>
-                <!-- 4 PM - 10 PM in 15-min increments -->
-                <option value="16:00">16:00</option>
-                <option value="16:15">16:15</option>
-                <option value="16:30">16:30</option>
-                <option value="16:45">16:45</option>
-                <option value="17:00">17:00</option>
-                <option value="17:15">17:15</option>
-                <option value="17:30">17:30</option>
-                <option value="17:45">17:45</option>
-                <option value="18:00">18:00</option>
-                <option value="18:15">18:15</option>
-                <option value="18:30">18:30</option>
-                <option value="18:45">18:45</option>
-                <option value="19:00">19:00</option>
-                <option value="19:15">19:15</option>
-                <option value="19:30">19:30</option>
-                <option value="19:45">19:45</option>
-                <option value="20:00">20:00</option>
-                <option value="20:15">20:15</option>
-                <option value="20:30">20:30</option>
-                <option value="20:45">20:45</option>
-                <option value="21:00">21:00</option>
-                <option value="21:15">21:15</option>
-                <option value="21:30">21:30</option>
-                <option value="21:45">21:45</option>
-                <option value="22:00">22:00</option>
-              </select>
+            <div class="send">
+              <div class="captcha"><div class="g-recaptcha" data-sitekey="6LfvMvIqAAAAAMdvKSCV9Xew7w8oVeOQKNzs0bfp"></div></div>
+              <button class="btn" type="submit">Book table</button>
             </div>
-          </div>
-          <input type="hidden" name="form_type" value="booking">
-          
-          <!-- reCAPTCHA widget (Booking Form) -->
-          <div class="g-recaptcha" data-sitekey="6LfvMvIqAAAAAMdvKSCV9Xew7w8oVeOQKNzs0bfp" data-theme="dark"></div>
-          <br>
-          <button type="submit" class="button">Book Table</button>
-        </form>
-        <!-- Status message container -->
-        <div class="status-message"></div>
+          </form>
+
+          <form action="/contact" method="post" id="messageForm" hidden>
+            <!-- Honeypot fields for spam bot prevention -->
+            <input type="text" name="hp_field1" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <input type="text" name="hp_field2" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <input type="hidden" name="form_type" value="message">
+            <div class="fields">
+              <label class="wide" for="m-name">Name<input type="text" id="m-name" name="name" autocomplete="name" required></label>
+              <label class="wide" for="m-email">Email<input type="email" id="m-email" name="email" autocomplete="email" required></label>
+              <label class="wide grow" for="m-message">Message<textarea id="m-message" name="message" rows="5" required></textarea></label>
+            </div>
+            <div class="send">
+              <div class="captcha"><div class="g-recaptcha" data-sitekey="6LfvMvIqAAAAAMdvKSCV9Xew7w8oVeOQKNzs0bfp"></div></div>
+              <button class="btn" type="submit">Send message</button>
+            </div>
+          </form>
+
+          <p class="status-message" role="status"></p>
+        </div>
+      </div>
+    </div>
+
+    <section class="sheet torn visit">
+      <div class="wrap visit-columns">
+        <div class="place">
+          <h2><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Da+Gurkha+Fine+Dining,+114+South+Road,+Waterloo,+Liverpool+L22+0ND" target="_blank" rel="noopener">114 South Road, <span>Waterloo</span></a></h2>
+          <dl class="facts">
+            <div><dt>Postcode</dt><dd>Liverpool L22 0ND</dd></div>
+            <div><dt>By train</dt><dd>Waterloo station, also on South Road</dd></div>
+            <div><dt>Line</dt><dd>Merseyrail, Northern line</dd></div>
+            <div><dt>Getting here</dt><dd><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Da+Gurkha+Fine+Dining,+114+South+Road,+Waterloo,+Liverpool+L22+0ND" target="_blank" rel="noopener">Get directions</a></dd></div>
+          </dl>
+        </div>
+        <div class="print entrance"><img src="/content/home/entrance.webp" alt="The entrance to Da Gurkha at 114 South Road" width="1000" height="739" loading="lazy"></div>
+        <iframe class="map" title="Map of Da Gurkha, 114 South Road, Waterloo" src="https://www.google.com/maps?q=Da+Gurkha+Fine+Dining,+114+South+Rd,+Waterloo,+Liverpool+L22+0ND&amp;output=embed" allowfullscreen loading="lazy"></iframe>
       </div>
     </section>
-    
-    <!-- Footer -->
-    <footer>
-      <p>&copy; Da Gurkha, Liverpool | All rights reserved.</p>
-    </footer>
-    
-    <script src="/src/script.js"></script>
-  </body>
+  </main>
+
+  <footer class="sheet torn torn-b">
+    <div class="wrap">
+      <p>&copy; Da Gurkha, Liverpool</p>
+      <nav aria-label="Footer">
+        <a href="/menu">Menu</a>
+        <a href="/contact">Contact</a>
+        <a href="https://www.facebook.com/profile.php?id=61563020801861" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/gurkhasliverpool/" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="/src/home.js"></script>
+  <script src="/src/script.js"></script>
+</body>
 </html>

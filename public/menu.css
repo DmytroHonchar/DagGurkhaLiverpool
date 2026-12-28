@@ -1,540 +1,476 @@
-/* Global Reset and Base Styles */
-body, html {
-    margin: 0;
-    padding: 0;
-    font-family: 'Lora', sans-serif;
-    background-color: #000;
-    color: #fff;
-    width: 100%;
-    min-height: 100vh;
-    overflow-x: hidden;
-    /* Added to fix footer */
-    display: flex;
-    flex-direction: column; 
+/* Da Gurkha — menu page. Shared styles are in home.css */
+
+/* ================= Section bar ================= */
+.index {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: var(--paper) url('/content/home/grain.svg');
+  border-block: 1px solid var(--ink);
 }
-  a {
-    color: inherit;
-    text-decoration: none;
-  }
-  
-  /* ================= Header ================= */
-  header {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    padding: 10px;
-    width: 100%;
-    height: 100px;
-    box-sizing: border-box;
-    text-align: center;
-    align-items: center;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-    background-color: #300202;
-  }
-  
-  nav a {
-    font-family: 'Lora', sans-serif;
-    font-weight: bold;
-    text-decoration: none;
-    font-size: 27px;
-    padding: 10px;
-    margin: 10px 20px;
-    color: white;
-    display: inline-block;
-    transition: transform 0.5s ease, color 0.5s ease;
-    transform-origin: center bottom;
-  }
-  
-  nav a:hover {
-    color: rgb(207, 18, 18);
-    transform: scale(1.1);
-  }
-  
-  .momo-sticker {
-    margin-left: 20px;
-    margin-top: 20px;
-    transition: transform 0.5s ease;
-  }
-  
-  .momo-sticker:hover {
-    transform: scale(1.1);
-  }
-  
-  .media {
-    margin-left: 0px;
-    display: flex;
-    align-items: center;
-  }
-  
-  .media a {
-    text-decoration: none;
-    margin: 5px;
-    transition: transform 0.5s ease;
-  }
-  
-  .media a img {
-    transition: transform 0.5s ease;
-  }
-  
-  .media a:hover img {
-    transform: scale(1.1);
-  }
-  
-  /* Menu Page */
-  .menu-page {
-    padding: 2px 20px;
-    flex: 1; /* This pushes the footer to the bottom */
+
+.index .wrap {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.index a {
+  flex: none;
+  padding: 11px 0 9px;
+  border-bottom: 3px solid transparent;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.index a:hover {
+  color: var(--red);
+}
+
+.index a[aria-current] {
+  border-color: var(--red);
+  color: var(--red);
+}
+
+.index a:focus-visible {
+  outline-offset: -3px;
+}
+
+/* ================= Courses ================= */
+.course {
+  padding: 30px 0 56px;
+}
+
+.course,
+.half,
+#kids-menu {
+  scroll-margin-top: 44px;
+}
+
+.course h2 {
+  margin-bottom: 16px;
+}
+
+.red {
+  --sheet: var(--red);
+  --rule: rgba(255, 255, 255, 0.45);
+  color: #fff;
+}
+
+.black {
+  --sheet: #1b1918;
+  --rule: rgba(255, 255, 255, 0.32);
+  color: #f3f1ea;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: calc(var(--col) * 2);
+}
+
+.column {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+/* The thin line between newspaper columns */
+.column + .column::before,
+.half + .half::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 calc(var(--col) * -1);
+  border-left: 1px solid var(--rule);
+}
+
+.wide {
+  grid-column: span 2;
+}
+
+.widest {
+  grid-column: span 3;
+}
+
+.column > h3 {
+  padding-bottom: 7px;
+  border-bottom: 1px solid currentColor;
+}
+
+.dishes-list {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+/* Columns end on the same line: dishes share the spare space, or the photo takes it */
+.dishes-list > li {
+  flex: 1 0 auto;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-content: start;
+  gap: 2px 14px;
+  padding: 11px 0 12px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.dishes-list > li:last-child {
+  border-bottom: 0;
+}
+
+.dishes-list:has(.print) > li:not(:has(.print)) {
+  flex-grow: 0;
+}
+
+.dishes-list > li:has(.print) {
+  grid-template-rows: 1fr;
+  align-content: stretch;
+}
+
+.pair,
+.three {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: calc(var(--col) * 2);
+}
+
+.three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.pair > li:nth-last-child(2) {
+  border-bottom: 0;
+}
+
+.dishes-list + h3 {
+  margin-top: 14px;
+}
+
+.three > li:nth-last-child(-n + 3) {
+  border-bottom: 0;
+}
+
+h4 {
+  margin: 0;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.25;
+  letter-spacing: -0.005em;
+}
+
+.dishes-list p {
+  grid-column: 1 / -1;
+  line-height: 1.36;
+  text-wrap: pretty;
+}
+
+.dishes-list .sizes {
+  margin-top: 3px;
+  font-weight: 600;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.dishes-list .print {
+  grid-column: 1 / -1;
+  min-height: 168px;
+  margin-bottom: 8px;
+}
+
+/* ================= Price table ================= */
+.prices {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.prices th,
+.prices td {
+  padding: 9px 0 8px 18px;
+  border-bottom: 1px solid var(--rule);
+  font-weight: 600;
+  text-align: right;
+  vertical-align: baseline;
+  white-space: nowrap;
+}
+
+.prices th:first-child {
+  padding-left: 0;
+  text-align: left;
+  white-space: normal;
+}
+
+.prices thead th {
+  padding-block: 0 7px;
+  border-color: #fff;
+}
+
+.prices tbody th {
+  font-size: 20px;
+  line-height: 1.25;
+}
+
+.prices th div {
+  display: grid;
+  grid-template-columns: 8.2em 1fr;
+  align-items: baseline;
+}
+
+.prices th span {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.4;
+  text-wrap: pretty;
+}
+
+.prices td {
+  width: 7.2%;
+  min-width: 74px;
+  font-size: 17px;
+}
+
+.prices tbody tr:not(.group):hover {
+  background: rgba(0, 0, 0, 0.16);
+}
+
+.prices .group th {
+  padding-top: 26px;
+  border-color: #fff;
+  font-size: 16px;
+}
+
+/* ================= Grill and specials ================= */
+.halves {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: calc(var(--col) * 2);
+}
+
+.half {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.half .columns {
+  flex: 1;
+  grid-template-columns: 1fr 1fr;
+}
+
+#fresh-grill .dishes-list {
+  border-top: 1px solid currentColor;
+}
+
+.column:has(.motto) .dishes-list {
+  flex: none;
+}
+
+.motto {
+  display: grid;
+  flex: 1;
+  align-content: center;
+  margin: 6px 0 0;
+  padding: 18px 16px;
+  border: 4px double var(--red);
+  color: var(--red);
+  text-align: center;
+}
+
+.motto p {
+  font-weight: 600;
+  font-size: clamp(22px, 1.9vw, 28px);
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+.motto footer {
+  padding: 8px 0 0;
+}
+
+/* The bread was photographed on black, so it sits straight on the black sheet */
+.breads {
+  place-self: center;
+  width: 86%;
+  aspect-ratio: 834 / 1500;
+}
+
+.black .print img {
+  filter: none;
+  mix-blend-mode: lighten;
+}
+
+.vegan-side .print {
+  flex: 1;
+  min-height: 150px;
+  margin-bottom: 20px;
+}
+
+.vegan-side .dishes-list {
+  flex: none;
+}
+
+#kids-menu .ad-link {
+  grid-column: span 2;
+}
+
+/* ================= Tablet ================= */
+@media (max-width: 1080px) {
+  .columns {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 24px;
   }
 
-  .menu-header {
-    text-align: center;
-    margin-bottom: 20px;
-  }
-  
-  .menu-header h1 {
-    font-size: 2.5rem;
-    margin-bottom: 10px;
-  }
-  
-  .menu-header p {
-    font-size: 1.2rem;
-    max-width: 600px;
-    margin: 0 auto 10px;
-    line-height: 1.4;
-  }
-  
-  /* Tab Buttons */
-.menu-tabs {
-    text-align: center;
-    /* border-bottom: 1px solid #555; */
-    margin-bottom: 20px;
-  }
-  
-  .menu-tabs .tab-btn {
-    background: none;
-    border: none;
-    color: #fff;
-    font-size: 1.1rem;
-    margin: 0 20px;
-    padding: 10px 0;
-    cursor: pointer;
-    position: relative;
-    outline: none;
-    transition: color 0.3s;
-    font-weight: bold;
-  }
-  
-  .menu-tabs .tab-btn::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    bottom: 0;
-    width: 0;
-    height: 2px;
-    background: rgb(207, 18, 18);
-    transition: width 0.3s;
-  }
-  
-  .menu-tabs .tab-btn:hover {
-    color: rgb(207, 18, 18);
-  }
-  
-  .menu-tabs .tab-btn.active {
-    color: rgb(207, 18, 18);
-  }
-  
-  .menu-tabs .tab-btn.active::after {
-    width: 100%;
-  }
-  
-  
-  /* Menu Container and Sections */
-  .menu-container {
-    max-width: 1200px;
-    margin: 0 auto;
+  .column:nth-child(odd)::before {
+    display: none;
   }
 
-  .menu-section {
-    display: block;
-    margin-bottom: 40px;
+  .halves {
+    grid-template-columns: 1fr;
+    row-gap: 34px;
   }
 
-  .menu-section h2 {
-    font-size: 2rem;
-    border-bottom: 2px solid #300202;
-    padding-bottom: 10px;
-    margin-bottom: 20px;
-  }
-  
-  /* Category Description */
-  .category-desc {
-    font-size: 1rem;
-    margin-bottom: 10px;
-    font-style: italic;
-    color: #ccc;
-  }
-  
-  /* Menu Categories as Two Column Grids */
-  .menu-category {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 20px;
-    margin-bottom: 30px;
+  .half + .half::before {
+    display: none;
   }
 
-  .menu-category h3 {
+  .wide,
+  .widest,
+  .vegan-side {
     grid-column: 1 / -1;
-    font-size: 1.5rem;
-    color: #dcdcdc;
-    margin-bottom: 10px;
-  }
-  
-  /* Menu Item Layout */
-  .menu-item {
-    padding: 10px;
-    border-bottom: 1px solid #333;
   }
 
-  .item-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
+  .wide::before,
+  .vegan-side::before {
+    display: none;
+  }
+
+  .three {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .three > li:nth-last-child(3) {
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .breads {
+    grid-area: 1 / 2;
+    width: 100%;
+    aspect-ratio: 1024 / 725;
+  }
+
+  .vegan-side .print {
+    flex: none;
+    aspect-ratio: 2.8;
+  }
+
+  .vegan-side .dishes-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: calc(var(--col) * 2);
+  }
+
+  .vegan-side li:nth-last-child(2) {
+    border-bottom: 0;
+  }
+
+  /* The curry description goes under its name */
+  .prices th div {
+    display: block;
+  }
+
+  .prices th span {
+    display: block;
+  }
+
+  .prices td,
+  .prices thead th {
+    padding-left: 12px;
+  }
 }
 
-  .item-header h4 {
-    margin: 0;
-    font-size: 1.3rem;
-    color: #cf1212;
-    text-align: left;
+/* ================= Phone ================= */
+@media (max-width: 700px) {
+  .columns,
+  .half .columns,
+  .pair,
+  .three,
+  .vegan-side .dishes-list {
+    grid-template-columns: 1fr;
   }
 
-  .price {
-    text-align: right;
-    min-width: 80px;
-    font-weight: bold;
+  .column::before {
+    display: none;
   }
 
-  .menu-item p {
-    margin: 5px 0 0;
-    text-align: left;
+  .pair > li:nth-last-child(2),
+  .vegan-side li:nth-last-child(2),
+  .three > li:nth-last-child(-n + 3):not(:last-child) {
+    border-bottom: 1px solid var(--rule);
   }
 
-  .menu-note {
-    font-size: 0.9rem;
-    font-style: italic;
-    margin-top: 20px;
-    color: #aaa;
+  #fresh-grill .columns {
+    row-gap: 0;
   }
-  
-  /* Footer */
-   /* ================= Footer ================= */
-   footer {
-    background-color: #300202;
-    color: #fff;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 25px 0;
-    font-family: 'Lora', serif;
-    font-size: 0.95em;
-    letter-spacing: 0.5px;
-    border-top: 1px solid rgba(207, 18, 18, 0.2);
-    margin-top: 0;
+
+  .motto {
+    margin-top: 10px;
   }
-  
-  footer p {
+
+  .breads {
+    grid-area: auto;
+  }
+
+  .vegan-side .print {
+    aspect-ratio: 1.75;
+  }
+
+  /* Each curry becomes a small block with its six prices */
+  .prices thead {
+    display: none;
+  }
+
+  .prices tr {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px 14px;
+    padding: 13px 0 12px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .prices th,
+  .prices td {
     width: auto;
-    text-align: center;
-    margin: 0;
-    color: #e0e0e0;
-    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
-  }
-  
-  /* Responsive Adjustments */
-  @media (max-width: 768px) {
-    header nav a {
-      font-size: 20px;
-      margin: 0 10px;
-    }
-    .menu-tabs .tab-btn {
-      padding: 8px 15px;
-      margin: 5px 2px;
-      font-size: 1rem;
-    }
-    .item-header h4 {
-      font-size: 1.1rem;
-    }
-  }
-  
-  /* Main Courses Layout */
-  .main-course-category {
-    margin-bottom: 30px;
-    padding-bottom: 15px;
-    border-bottom: 1px solid #333;
-  }
-  .main-course-category .dish-name {
-    font-size: 1.7rem;
-    color: #cf1212; /* Red dish name */
-    margin: 0 0 5px;
-  }
-  .main-course-category .dish-desc {
-    font-size: 1rem;
-    margin: 0 0 10px;
-    color: #ccc;
-  }
-  
-  /* Updated dish options: two-column grid with separate entries */
-  .dish-options {
-    list-style: none;
+    min-width: 0;
     padding: 0;
-    margin: 0;
-    display: grid;
-    grid-template-columns: repeat(2, minmax(150px, 200px));
-    gap: 10px 100px; /* 10px row gap, 20px column gap */
+    border: 0;
+    text-align: left;
   }
 
-  .dish-options li {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    font-size: 16px;
+  .prices tbody th {
+    grid-column: 1 / -1;
   }
 
-  .option-name {
-    flex: 1;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
+  .prices td::before {
+    content: attr(data-kind);
+    display: block;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 1.2;
   }
 
-  .option-price {
-    flex-shrink: 0;
-    margin-left: 5px;
-    white-space: nowrap;
-    font-weight: bold;
-  }
-  
-  .side-prices{
-    margin-top: 10px;
-    font-weight: bold;
+  .prices .group {
+    padding: 24px 0 8px;
+    border-color: #fff;
   }
 
-  /* Indian Choices Section: Updated to match overall style */
-.indian-choice {
-    padding: 10px;
-    border-bottom: 1px solid #333;
-  }
-
-  .indian-dish {
-    font-size: 1.3rem;
-    color: #cf1212;
-    margin: 0 0 5px;
-  }
-
-  .dish-desc {
-    font-size: 1rem;
-    margin: 0 0 10px;
-    color: #ccc;
-  }
-
-  .indian-options {
-    list-style: none;
+  .prices .group th {
     padding: 0;
-    margin: 0;
-    margin-top: 20px;
-    display: grid;
-    grid-template-columns: repeat(2, minmax(120px, 1fr));
-    gap: 5px 20px;  /* 5px row gap, 20px column gap */
-    font-size: 1rem;
   }
 
-  .indian-options li {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  #kids-menu .ad-link {
+    grid-column: auto;
   }
-
-  .indian-options li span:first-child {
-    font-weight: bold;
-  }
-
-
-  /* ===== Navigation Overlay & Mobile Menu Styles ===== */
-.menu-icon {
-    display: none; /* Hidden by default on larger screens */
-    cursor: pointer;
-  }
-  
-  .nav-overlay {
-    display: none; /* Initially hidden */
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    z-index: 1000;
-    background-color: rgba(48, 2, 2, 0.95);
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-  }
-  
-  .nav-overlay.active {
-    display: flex;
-    animation: slideIn 0.5s forwards;
-  }
-  
-  .nav-overlay.inactive {
-    animation: slideOut 0.5s forwards;
-    display: flex;
-  }
-  
-  .nav-overlay nav {
-    display: flex;
-    flex-direction: column;
-    text-align: center;
-  }
-  
-  .nav-overlay nav a {
-    display: block;
-    color: white;
-    font-size: 30px;
-    text-decoration: none;
-    margin: 10px 0;
-    transition: color 0.3s ease;
-  }
-  
-  .nav-overlay nav a:hover {
-    color: rgb(207, 18, 18);
-  }
-  
-  .close-btn {
-    position: absolute;
-    top: 20px;
-    right: 30px;
-    font-size: 40px;
-    color: white;
-    cursor: pointer;
-  }
-  
-  body.no-scroll {
-    overflow: hidden;
-  }
-  
-  /* Keyframe animations for the overlay */
-  @keyframes slideIn {
-    from { transform: translateX(100%); }
-    to { transform: translateX(0); }
-  }
-  
-  @keyframes slideOut {
-    from { transform: translateX(0); }
-    to { transform: translateX(100%); }
-  }
-  
-  
-  /* ===== Responsive Adjustments ===== */
-@media (max-width: 768px) {
-    /* Hide the inline nav and logo on small screens */
-    header > nav {
-        display: none;
-    }
-  
-    header {
-        position: static;
-        width: 100%;
-        padding: 0px 10px;
-        height: 70px;
-    }
-    
-    .momo-sticker {
-      display: none;
-    }
-    
-    /* Show the mobile menu icon */
-    .menu-icon {
-      display: block;
-      margin-left: auto;
-      transition: transform 0.3s ease;
-      cursor: pointer;
-    }
-  }
-
-
-  @media (max-width: 480px) {
-    .dish-options {
-      grid-template-columns: 1fr; 
-      gap: 10px;
-    }
-  }
-
-
-  .section-title {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    margin-bottom: 10px;
-  }
-  
-  .section-img {
-    max-width: 440px;
-    height: auto;
-  }
-
-  .button{
-    display: inline-block;
-    padding: 12px 24px;
-    background-color: #300202;
-    color: #fff;
-    text-decoration: none;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-    transition: background-color 0.2s, transform 0.2s;
-    font-family: 'Lora', sans-serif;
-    font-size: 1.2rem;
-    margin-top: 10px;
-  }
-
-  .button:hover{
-    background-color: #cf1212;
-    transform: translateY(-3px);
-  }
-  
-  
-
-  .section-image {
-    display: block;
-    max-width: 150px;
-    height: auto;
-    margin: 10px auto 20px;
-    border-radius: 8px;
-    border: 2px solid #300202;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
-    object-fit: cover;
-  }
-  
-  @media (max-width: 768px) {
-    .section-image {
-      max-width: 120px;
-    }
-  }
-
-
-  /* ================= Font Faces ================= */
-  @font-face {
-    font-family: 'LekhanaRegular';
-    src: url('/font-family/Lekhana\ Regular.woff2') format('woff2'),
-         url('/font-family/Lekhana\ Regular.woff') format('woff'),
-         url('/font-family/Lekhana\ Regular.otf') format('opentype');
-    font-display: swap;
-  }
-  
-  
-@font-face {
-  font-family: 'Lora';
-  src: url('/font-family/Lora-VariableFont_wght.woff2') format('woff2'),
-       url('/font-family/Lora-VariableFont_wght.woff') format('woff'),
-       url('/font-family/Lora-VariableFont_wght.ttf') format('truetype');
-  font-display: swap;
 }
