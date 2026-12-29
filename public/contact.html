@@ -57,11 +57,10 @@
           <a href="/">Home</a>
           <a href="/menu">Menu</a>
           <a href="/contact" aria-current="page">Contact</a>
-          <a class="nav-phone" href="tel:+441519490312">
-            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 3h4l2 5-3 2a16 16 0 0 0 7 7l2-3 5 2v4a2 2 0 0 1-2 2C10 21 3 14 2 5a2 2 0 0 1 2-2Z"/></svg>
-            0151 949 0312
-          </a>
-          <a class="nav-book" href="/contact#booking">Book a table</a>
+          <span class="nav-social">
+            <a href="https://www.facebook.com/profile.php?id=61563020801861" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M14 22v-8.2h2.9l.5-3.6H14V8c0-1.1.4-1.8 1.9-1.8h1.7V3c-.5-.1-1.5-.2-2.5-.2-2.9 0-4.8 1.7-4.8 4.8v2.6H7.2v3.6h3.1V22z"/></svg><span>Facebook</span></a>
+            <a href="https://www.instagram.com/gurkhasliverpool/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg><span>Instagram</span></a>
+          </span>
         </nav>
         <div class="masthead">
           <span class="ear ear-logo"><span class="knives" aria-hidden="true"></span></span>
@@ -85,7 +84,7 @@
             <div><dt>Tuesday to Sunday</dt><dd>16:00 to 22:00</dd></div>
             <div><dt>Monday</dt><dd>Closed</dd></div>
           </dl>
-          <div class="print"><img src="/content/home/tables.webp" alt="Tables set for dinner" width="1000" height="626"></div>
+          <div class="print"><img src="/content/home/dining-room-wide.webp" alt="The dining room at Da Gurkha" width="1400" height="700"></div>
         </div>
 
         <div class="coupon contact-form">
@@ -136,18 +135,32 @@
     </div>
 
     <section class="sheet torn visit">
-      <div class="wrap visit-columns">
+      <div class="wrap visit-columns visit-contact">
         <div class="place">
           <h2><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Da+Gurkha+Fine+Dining,+114+South+Road,+Waterloo,+Liverpool+L22+0ND" target="_blank" rel="noopener">114 South Road, <span>Waterloo</span></a></h2>
           <dl class="facts">
             <div><dt>Postcode</dt><dd>Liverpool L22 0ND</dd></div>
             <div><dt>By train</dt><dd>Waterloo station, also on South Road</dd></div>
             <div><dt>Line</dt><dd>Merseyrail, Northern line</dd></div>
-            <div><dt>Getting here</dt><dd><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Da+Gurkha+Fine+Dining,+114+South+Road,+Waterloo,+Liverpool+L22+0ND" target="_blank" rel="noopener">Get directions</a></dd></div>
+            <div class="directions"><dt>Getting here</dt><dd><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Da+Gurkha+Fine+Dining,+114+South+Road,+Waterloo,+Liverpool+L22+0ND" target="_blank" rel="noopener">Get directions</a></dd></div>
           </dl>
         </div>
-        <div class="print entrance"><img src="/content/home/entrance.webp" alt="The entrance to Da Gurkha at 114 South Road" width="1000" height="739" loading="lazy"></div>
-        <iframe class="map" title="Map of Da Gurkha, 114 South Road, Waterloo" src="https://www.google.com/maps?q=Da+Gurkha+Fine+Dining,+114+South+Rd,+Waterloo,+Liverpool+L22+0ND&amp;output=embed" allowfullscreen loading="lazy"></iframe>
+        <div class="print entrance"><img src="/content/home/shopfront.webp" alt="The entrance to Da Gurkha at 114 South Road" width="1000" height="1000" loading="lazy"></div>
+        <div class="map">
+          <!-- Phones and tablets get this drawn map; the live Google map is for wide screens -->
+          <a class="map-drawn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Da+Gurkha+Fine+Dining,+114+South+Road,+Waterloo,+Liverpool+L22+0ND" target="_blank" rel="noopener">
+            <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Map: Da Gurkha is on South Road, between Waterloo station and Crosby Road North">
+              <g fill="none" stroke-linejoin="round"><g stroke="#c9c3b3" stroke-width="13"><path d="M-12 76 120 192 M164 156 224 232 316 296 M184 140 100 8 80-20 M232 104 184 24 160-24 M20 256 72 336 M20 256-32 192 M320 30 368 14 444-36"/></g><g stroke="#aaa391" stroke-width="25"><path d="M-12 281 20 256 106 194 216 118 316 50"/><path d="M292-80 304 16 320 112 356 232 384 330"/></g><path d="M-12 76 120 192 M164 156 224 232 316 296 M184 140 100 8 80-20 M232 104 184 24 160-24 M20 256 72 336 M20 256-32 192 M320 30 368 14 444-36" stroke="#fff" stroke-width="10"/><path d="M-12 281 20 256 106 194 216 118 316 50 M292-80 304 16 320 112 356 232 384 330" stroke="#fff" stroke-width="22"/>
+              <path d="M-48 48 8 112 56 168 106 220 208 328" stroke="#1b1918" stroke-width="2"/><path d="M-48 48 8 112 56 168 106 220 208 328" stroke="#1b1918" stroke-width="9" stroke-dasharray="2 9"/></g>
+              <path id="south-road" d="M118 190 216 122" fill="none"/><path id="crosby-road" d="M322 98 360 230 384 312" fill="none"/>
+              <g fill="#1b1918" font-size="15" font-weight="600"><text dy="3"><textPath href="#south-road" startOffset="4">South Road</textPath></text><text dy="5"><textPath href="#crosby-road" startOffset="6">Crosby Road North</textPath></text></g>
+              <circle cx="100" cy="213" r="9" fill="#1b1918" stroke="#fff" stroke-width="2.5"/><text x="117" y="220" font-size="16" font-weight="600" fill="#1b1918" stroke="#ebe7db" stroke-width="5" paint-order="stroke">Waterloo station</text>
+              <path d="M221 128c-3-17-19-24-19-41a19 19 0 0 1 38 0c0 17-16 24-19 41z" fill="#9f141b" stroke="#fff" stroke-width="2"/><circle cx="221" cy="87" r="6.5" fill="#fff"/>
+              <text x="194" y="84" text-anchor="end" font-size="21" font-weight="600" fill="#9f141b" stroke="#ebe7db" stroke-width="6" paint-order="stroke">Da Gurkha</text>
+            </svg>
+            <span class="btn">Open in Google Maps</span>
+          </a>
+          <iframe title="Map of Da Gurkha, 114 South Road, Waterloo" src="https://www.google.com/maps?q=Da+Gurkha+Fine+Dining,+114+South+Rd,+Waterloo,+Liverpool+L22+0ND&amp;output=embed" allowfullscreen loading="lazy"></iframe></div>
       </div>
     </section>
   </main>

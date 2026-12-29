@@ -21,153 +21,125 @@
     open.textContent = hour < 16 ? '16:00 to 22:00' : 'until 22:00';
   }
 
-  // ================== Printed photos ==================
-  // Each photo prints like a newspaper picture: black dots first, then the colour.
   const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  function press(box) {
-    const img = box.querySelector('img');
-    box.classList.add('is-ready');
-    if (still) return { print() {} };
+  // ================== Photos and headings appear like the front page text ==================
+  if (!still) {
+    const watch = new Map();
+    document.querySelectorAll('.print:not([data-letter], [hidden])').forEach(box => {
+      watch.set(box, box.querySelector('img'));
+    });
+    document.querySelectorAll('.sheet:not(.front) h2').forEach(h2 => watch.set(h2, h2));
 
-    const canvas = document.createElement('canvas');
-    canvas.setAttribute('aria-hidden', 'true');
-    const ctx = canvas.getContext('2d');
-    const styles = getComputedStyle(box);
-    const ink = styles.color, paper = styles.getPropertyValue('--sheet').trim();
-    const onDark = Boolean(box.closest('.visit'));
-    let dots = [], width = 0, height = 0, run = 0, printed = false;
-    box.appendChild(canvas);
-    img.style.opacity = 0;
-
-    // Turn the visible part of the photo into a grid of dots
-    function sample() {
-      width = box.clientWidth;
-      height = box.clientHeight;
-      const scale = Math.min(window.devicePixelRatio || 1, 2);
-      canvas.width = width * scale;
-      canvas.height = height * scale;
-      ctx.setTransform(scale, 0, 0, scale, 0, 0);
-
-      const small = document.createElement('canvas');
-      small.width = width;
-      small.height = height;
-      const sctx = small.getContext('2d', { willReadFrequently: true });
-      const fit = Math.max(width / img.naturalWidth, height / img.naturalHeight);
-      const [px, py] = getComputedStyle(img).objectPosition.split(' ').map(v => parseFloat(v) / 100);
-      const w = img.naturalWidth * fit, h = img.naturalHeight * fit;
-      sctx.drawImage(img, (width - w) * px, (height - h) * py, w, h);
-      const data = sctx.getImageData(0, 0, width, height).data;
-
-      const pitch = 4.2, cos = Math.cos(0.4), sin = Math.sin(0.4), reach = width + height;
-      dots = [];
-      for (let v = -reach; v < reach; v += pitch) {
-        for (let u = -reach; u < reach; u += pitch) {
-          const x = u * cos - v * sin, y = u * sin + v * cos;
-          if (x < 0 || y < 0 || x >= width || y >= height) continue;
-          const i = ((y | 0) * width + (x | 0)) * 4;
-          dots.push({ x, y, tone: (data[i] * 0.45 + data[i + 1] * 0.4 + data[i + 2] * 0.15) / 255 });
-        }
-      }
-      const tones = dots.map(d => d.tone).sort((a, b) => a - b);
-      const low = tones[Math.floor(tones.length * 0.04)], high = tones[Math.floor(tones.length * 0.95)];
-      dots.forEach(d => {
-        const tone = Math.pow(Math.min(1, Math.max(0, (d.tone - low) / (high - low || 1))), 0.72);
-        d.r = pitch * 0.72 * Math.sqrt(onDark ? tone : 1 - tone);
+    const seen = new IntersectionObserver(entries => {
+      entries.forEach(({ isIntersecting, target }) => {
+        if (!isIntersecting) return;
+        seen.unobserve(target);
+        const el = watch.get(target);
+        el.classList.replace('ink-wait', 'ink');
+        el.addEventListener('animationend', () => el.classList.remove('ink'), { once: true });
       });
-    }
+    }, { threshold: 0.25 });
 
-    function draw(progress) {
-      ctx.fillStyle = paper;
-      ctx.fillRect(0, 0, width, height);
-      ctx.fillStyle = ink;
-      ctx.beginPath();
-      for (const d of dots) {
-        const k = Math.min(1, Math.max(0, (progress * 1.4 - d.y / height) / 0.4));
-        const r = d.r * k * (2 - k);
-        if (r < 0.25) continue;
-        ctx.moveTo(d.x + r, d.y);
-        ctx.arc(d.x, d.y, r, 0, Math.PI * 2);
-      }
-      ctx.fill();
-    }
-
-    function mask(value) {
-      canvas.style.webkitMaskImage = value;
-      canvas.style.maskImage = value;
-    }
-
-    function finish() {
-      printed = true;
-      draw(1);
-      img.style.opacity = '';
-      canvas.style.visibility = 'hidden';
-      mask('none');
-    }
-
-    function print(speed = 1) {
-      const id = ++run;
-      printed = false;
-      sample();
-      draw(0);
-      mask('none');
-      canvas.style.visibility = '';
-      const black = 1000 / speed, colour = 900 / speed;
-      let start;
-      requestAnimationFrame(function frame(now) {
-        if (id !== run || printed) return;
-        start ??= now;
-        const t = now - start;
-        if (t < black) draw(t / black);
-        else {
-          // The colour rolls down over the finished dots
-          if (img.style.opacity !== '') draw(1);
-          img.style.opacity = '';
-          const edge = Math.min(1, (t - black) / colour) * 125;
-          mask(`linear-gradient(transparent ${edge - 25}%, #000 ${edge}%)`);
-          if (t >= black + colour) return finish();
-        }
-        requestAnimationFrame(frame);
-      });
-      // Never leave a photo blank if the browser pauses animation
-      setTimeout(() => { if (id === run && !printed) finish(); }, black + colour + 1200);
-    }
-
-    return { print };
+    watch.forEach((el, target) => {
+      el.classList.add('ink-wait');
+      seen.observe(target);
+    });
   }
 
-  const whenLoaded = img => img.complete ? Promise.resolve() : new Promise(done => {
-    img.addEventListener('load', done, { once: true });
-    img.addEventListener('error', done, { once: true });
-  });
+  // ================== The letter from Nepal ==================
+  // The owner's photo arrives by post. The envelope waits with its address side up,
+  // then turns over, opens, and the photo comes out. It plays once.
+  const box = document.querySelector('[data-letter]');
 
-  const presses = new Map();
-  const seen = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
+  if (box && !still && 'animate' in box) {
+    box.appendChild(document.getElementById('letter').content.cloneNode(true));
+    box.classList.add('has-letter');
+    const letter = box.querySelector('.letter');
+    const part = name => letter.querySelector(name);
+    const [front, back, pocket] = ['.envelope-front', '.envelope-back', '.envelope-pocket'].map(part);
+    const photo = part('.letter-photo');
+    const hide = [back, pocket, photo, part('.flap-open')];
+    hide.forEach(el => { el.style.visibility = 'hidden'; });
+
+    const move = (el, frames, delay, duration, easing = 'ease-in-out') =>
+      el.animate(frames, { delay, duration, easing, fill: 'both' });
+    const at = (time, action) => setTimeout(action, time);
+
+    function play() {
+      const width = box.clientWidth, height = box.clientHeight;
+      const envelope = width * 0.625, middle = height * 0.95 - envelope / 2;
+      const scale = Math.min(0.62, envelope * 0.94 / height);
+      const place = (y, size, turn = 0) => ({ transform: `translateY(${y}px) rotate(${turn}deg) scale(${size})` });
+      const inside = place(middle - height / 2, scale);
+      const out = place(height * scale / 2 - height / 2 - height * 0.06, scale, -2);
+
+      // 1. A moment to read the address, then the envelope turns over
+      move(front, [{ transform: 'perspective(1100px) rotateY(0)' }, { transform: 'perspective(1100px) rotateY(90deg)' }], 750, 260, 'ease-in');
+      at(1010, () => {
+        front.style.visibility = 'hidden';
+        [back, pocket].forEach(el => {
+          el.style.visibility = '';
+          // Not held at the end: the same envelope moves again in step 3
+          el.animate([{ transform: 'perspective(1100px) rotateY(-90deg)' }, { transform: 'none' }], { duration: 300, easing: 'ease-out' });
+        });
+      });
+
+      // 2. The flap opens, wax seal and all
+      move(part('.flap-closed'), [{ transform: 'perspective(800px) rotateX(0)' }, { transform: 'perspective(800px) rotateX(90deg)' }], 1520, 220, 'ease-in');
+      at(1740, () => {
+        photo.style.visibility = '';
+        part('.flap-closed').style.visibility = 'hidden';
+        part('.flap-open').style.visibility = '';
+        move(part('.flap-open'), [{ transform: 'perspective(800px) rotateX(-90deg)' }, { transform: 'perspective(800px) rotateX(0)' }], 0, 260, 'ease-out');
+      });
+
+      // 3. The photo comes out while the envelope drops away
+      photo.animate([
+        { ...inside, offset: 0, easing: 'cubic-bezier(0.3, 0, 0.3, 1)' },
+        { ...out, offset: 0.52, easing: 'cubic-bezier(0.4, 0, 0.15, 1)' },
+        { ...place(0, 1), offset: 1 }
+      ], { delay: 2020, duration: 1330, fill: 'both' });
+      [back, pocket].forEach(el => {
+        el.animate([{ transform: 'none' }, { transform: `translateY(${envelope * 1.6}px)` }],
+          { delay: 2380, duration: 520, easing: 'cubic-bezier(0.5, 0, 0.8, 0.6)', fill: 'forwards' });
+      });
+
+      // A timer, so the photo is always there even if the browser pauses animation
+      at(3400, () => {
+        letter.remove();
+        box.classList.remove('has-letter');
+      });
+    }
+
+    const seen = new IntersectionObserver(([entry]) => {
       if (!entry.isIntersecting) return;
-      seen.unobserve(entry.target);
-      presses.get(entry.target).print();
-    });
-  }, { threshold: 0.2 });
-
-  document.querySelectorAll('.print').forEach(async box => {
-    const img = box.querySelector('img');
-    await whenLoaded(img);
-    if (!img.naturalWidth) return;
-    presses.set(box, press(box));
-    if (!box.closest('[hidden]')) seen.observe(box);
-  });
+      seen.disconnect();
+      play();
+    }, { threshold: 0.6 });
+    seen.observe(box);
+  }
 
   // ================== Dishes to start with ==================
-  // Choosing a dish in the list prints its photo
+  // Choosing a dish in the list fades its photo in
   const photos = [...document.querySelectorAll('.starters-photo .print')];
   const choices = [...document.querySelectorAll('.starters-list button')];
+  let shown = 0;
   choices.forEach((button, chosen) => {
     button.addEventListener('click', () => {
-      if (!photos[chosen].hidden) return;
-      photos.forEach((photo, i) => { photo.hidden = i !== chosen; });
+      if (chosen === shown) return;
+      const before = photos[shown], after = photos[chosen];
+      shown = chosen;
       choices.forEach((other, i) => other.setAttribute('aria-pressed', String(i === chosen)));
-      presses.get(photos[chosen])?.print(2);
+      photos.forEach(photo => {
+        photo.getAnimations().forEach(fade => fade.cancel());
+        photo.hidden = photo !== before && photo !== after;
+        photo.style.zIndex = photo === after ? 1 : '';
+      });
+      if (still) { before.hidden = true; return; }
+      // The old photo stays solid underneath, so the paper never shines through
+      after.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 350, easing: 'ease' })
+        .onfinish = () => { before.hidden = true; };
     });
   });
 

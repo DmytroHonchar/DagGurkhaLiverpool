@@ -74,11 +74,10 @@
           <a href="/" aria-current="page">Home</a>
           <a href="/menu">Menu</a>
           <a href="/contact">Contact</a>
-          <a class="nav-phone" href="tel:+441519490312">
-            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 3h4l2 5-3 2a16 16 0 0 0 7 7l2-3 5 2v4a2 2 0 0 1-2 2C10 21 3 14 2 5a2 2 0 0 1 2-2Z"/></svg>
-            0151 949 0312
-          </a>
-          <a class="nav-book" href="/contact#booking">Book a table</a>
+          <span class="nav-social">
+            <a href="https://www.facebook.com/profile.php?id=61563020801861" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M14 22v-8.2h2.9l.5-3.6H14V8c0-1.1.4-1.8 1.9-1.8h1.7V3c-.5-.1-1.5-.2-2.5-.2-2.9 0-4.8 1.7-4.8 4.8v2.6H7.2v3.6h3.1V22z"/></svg><span>Facebook</span></a>
+            <a href="https://www.instagram.com/gurkhasliverpool/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg><span>Instagram</span></a>
+          </span>
         </nav>
         <div class="masthead">
           <span class="ear ear-logo"><span class="knives" aria-hidden="true"></span></span>
@@ -101,6 +100,7 @@
             <a class="btn btn-menu" href="/menu">View menu</a>
           </div>
           <p class="call">Or book by phone on <a href="tel:+441519490312">0151 949 0312</a></p>
+          <p class="call"><a href="#reviews">4.7 out of 5</a> from our guests on Tripadvisor</p>
         </div>
         <section class="starters" aria-labelledby="starters-title">
           <div class="starters-photo">
@@ -156,25 +156,44 @@
             <div><dt>Vegan</dt><dd>A full menu, from momos to mains</dd></div>
             <div><dt>Children</dt><dd>Kids meals from £5.50</dd></div>
             <div><dt>Spice</dt><dd>From very mild to scotch bonnet hot</dd></div>
-            <div><dt>Reviews</dt><dd><a href="https://www.tripadvisor.co.uk/Restaurant_Review-g8416751-d5598210-Reviews-Da_Gurkha_Fine_Dining-Waterloo_Merseyside_England.html" target="_blank" rel="noopener">Read what guests say on Tripadvisor</a></dd></div>
           </dl>
         </article>
-        <div class="rooms">
-          <div class="print room"><img src="/content/home/room.webp" alt="The dining room" width="1400" height="538" loading="lazy"></div>
-          <article class="owner">
-            <div class="print"><img src="/content/home/owner.webp" alt="The owner of Da Gurkha" width="800" height="755" loading="lazy"></div>
-            <div>
-              <h3>Meet the owner</h3>
-              <p>He grew up making Nepalese food the traditional way. When he moved to Liverpool he missed the flavours of home, so he brought a piece of Nepal to South Road.</p>
-            </div>
-          </article>
+        <div class="print room"><img src="/content/home/dining-room.webp" alt="The dining room and bar" width="1100" height="1049" loading="lazy"></div>
+        <article class="owner">
+          <div class="print" data-letter><img src="/content/home/owner.webp" alt="The owner of Da Gurkha" width="800" height="755" loading="lazy"></div>
+          <h3>Meet the owner</h3>
+          <p>He grew up making Nepalese food the traditional way. When he moved to Liverpool he missed the flavours of home, so he brought a piece of Nepal to South Road.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Reviews. Scores are from the restaurant's Tripadvisor page, December 2026: check them there from time to time -->
+    <section class="sheet torn reviews" id="reviews">
+      <div class="wrap reviews-columns">
+        <p class="score">
+          <strong>4.7</strong>
+          <span>
+            <svg viewBox="0 0 128 24" aria-hidden="true"><defs><clipPath id="stars-filled"><path d="M0 0h121v24H0z"/></clipPath></defs><g class="stars-empty"><path d="M12 2.2l3 6.5 7 .8-5.2 4.8 1.4 7-6.2-3.5-6.2 3.5 1.4-7L2 9.5l7-.8z" transform="translate(0)"/><path d="M12 2.2l3 6.5 7 .8-5.2 4.8 1.4 7-6.2-3.5-6.2 3.5 1.4-7L2 9.5l7-.8z" transform="translate(26)"/><path d="M12 2.2l3 6.5 7 .8-5.2 4.8 1.4 7-6.2-3.5-6.2 3.5 1.4-7L2 9.5l7-.8z" transform="translate(52)"/><path d="M12 2.2l3 6.5 7 .8-5.2 4.8 1.4 7-6.2-3.5-6.2 3.5 1.4-7L2 9.5l7-.8z" transform="translate(78)"/><path d="M12 2.2l3 6.5 7 .8-5.2 4.8 1.4 7-6.2-3.5-6.2 3.5 1.4-7L2 9.5l7-.8z" transform="translate(104)"/></g><g clip-path="url(#stars-filled)"><path d="M12 2.2l3 6.5 7 .8-5.2 4.8 1.4 7-6.2-3.5-6.2 3.5 1.4-7L2 9.5l7-.8z" transform="translate(0)"/><path d="M12 2.2l3 6.5 7 .8-5.2 4.8 1.4 7-6.2-3.5-6.2 3.5 1.4-7L2 9.5l7-.8z" transform="translate(26)"/><path d="M12 2.2l3 6.5 7 .8-5.2 4.8 1.4 7-6.2-3.5-6.2 3.5 1.4-7L2 9.5l7-.8z" transform="translate(52)"/><path d="M12 2.2l3 6.5 7 .8-5.2 4.8 1.4 7-6.2-3.5-6.2 3.5 1.4-7L2 9.5l7-.8z" transform="translate(78)"/><path d="M12 2.2l3 6.5 7 .8-5.2 4.8 1.4 7-6.2-3.5-6.2 3.5 1.4-7L2 9.5l7-.8z" transform="translate(104)"/></g></svg>
+            out of 5 on Tripadvisor
+          </span>
+        </p>
+        <div class="reviews-text">
+          <h2>What our guests think</h2>
+          <p>More than 650 people have reviewed us on Tripadvisor, and over 500 of them rated us excellent.</p>
+          <a class="btn btn-paper" href="https://www.tripadvisor.co.uk/Restaurant_Review-g8416751-d5598210-Reviews-Da_Gurkha_Fine_Dining-Waterloo_Merseyside_England.html" target="_blank" rel="noopener">Read the reviews</a>
         </div>
+        <dl class="scores">
+            <div style="--score: 96%"><dt>Food</dt><dd>4.8</dd></div>
+            <div style="--score: 96%"><dt>Service</dt><dd>4.8</dd></div>
+            <div style="--score: 92%"><dt>Value</dt><dd>4.6</dd></div>
+            <div style="--score: 90%"><dt>Atmosphere</dt><dd>4.5</dd></div>
+        </dl>
       </div>
     </section>
 
     <!-- Back page -->
-    <section class="sheet torn visit">
-      <div class="wrap visit-columns">
+    <section class="sheet torn torn-b visit">
+      <div class="wrap visit-columns visit-home">
         <div class="place">
           <h2><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Da+Gurkha+Fine+Dining,+114+South+Road,+Waterloo,+Liverpool+L22+0ND" target="_blank" rel="noopener">114 South Road, <span>Waterloo</span></a></h2>
           <dl class="facts">
@@ -186,7 +205,7 @@
             <div><dt>Getting here</dt><dd><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Da+Gurkha+Fine+Dining,+114+South+Road,+Waterloo,+Liverpool+L22+0ND" target="_blank" rel="noopener">Get directions</a></dd></div>
           </dl>
         </div>
-        <div class="print entrance"><img src="/content/home/entrance.webp" alt="The entrance to Da Gurkha at 114 South Road" width="1000" height="739" loading="lazy"></div>
+        <div class="print entrance"><img src="/content/home/shopfront.webp" alt="The entrance to Da Gurkha at 114 South Road" width="1000" height="1000" loading="lazy"></div>
           <form class="coupon" action="/contact#booking" method="get">
             <svg class="scissors" viewBox="0 0 40 22" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.7"><ellipse cx="6.2" cy="5.2" rx="4.6" ry="3.5" transform="rotate(18 6.2 5.2)"/><ellipse cx="6.2" cy="16.8" rx="4.6" ry="3.5" transform="rotate(-18 6.2 16.8)"/></g><path fill="currentColor" d="M10 5.6 17.6 9 38.6 13.6C36.4 15 33 14.8 30 14L16.4 11.2 9.4 7.8Z"/><path fill="currentColor" d="M10 16.4 17.6 13 38.6 8.4C36.4 7 33 7.2 30 8L16.4 10.8 9.4 14.2Z"/></svg>
             <h3>Table for dinner</h3>
@@ -213,6 +232,48 @@
       </nav>
     </div>
   </footer>
+
+  <!-- The airmail letter that brings the owner's photo (opened by src/home.js) -->
+  <template id="letter">
+    <div class="letter" aria-hidden="true">
+      <svg width="0" height="0"><defs><pattern id="airmail" width="44" height="12" patternUnits="userSpaceOnUse" patternTransform="skewX(-38)"><path d="M0 0h13v12H0z" fill="#9f141b"/><path d="M22 0h13v12H22z" fill="#27456f"/></pattern><clipPath id="pocket"><path d="M0 0 200 146 400 0v247q0 3-3 3H3q-3 0-3-3z"/></clipPath></defs></svg>
+      <div class="envelope envelope-back">
+        <svg class="lining" viewBox="0 0 400 250"><rect width="400" height="250" rx="3" fill="#7d1016"/><path d="M0 0h400v60H0z" fill="#000" opacity=".18"/></svg>
+        <svg class="flap flap-open" viewBox="0 0 400 156"><path d="M0 156 186 9q14-12 28 0l186 147z" fill="#efeadd"/><path d="M26 156 188 27q12-10 24 0l162 129z" fill="#8d1218"/></svg>
+      </div>
+      <img class="letter-photo" src="/content/home/owner.webp" alt="">
+      <div class="envelope envelope-pocket">
+        <svg viewBox="0 0 400 250">
+          <g clip-path="url(#pocket)">
+            <path d="M0 0h400v250H0z" fill="#f1ede2"/>
+            <path d="M0 250 184 118q16-11 32 0l184 132z" fill="#000" opacity=".1"/>
+            <path d="M0 252 184 121q16-11 32 0l184 131z" fill="#f7f4ea"/>
+            <path d="M0 0h400v250H0zM9 9v232h382V9z" fill="#f7f4ea" fill-rule="evenodd"/>
+            <path d="M0 0h400v250H0zM9 9v232h382V9z" fill="url(#airmail)" fill-rule="evenodd"/>
+          </g>
+        </svg>
+        <div class="flap flap-closed">
+          <svg viewBox="0 0 400 156"><path d="M0 2h400L214 149q-14 12-28 0z" fill="#000" opacity=".16"/><path d="M0 0h400L214 144q-14 12-28 0z" fill="#f4f1e6"/></svg>
+          <span class="seal"><span class="knives"></span></span>
+        </div>
+      </div>
+      <div class="envelope envelope-front">
+        <svg viewBox="0 0 400 250">
+          <rect width="400" height="250" rx="3" fill="#f4f1e6"/>
+          <path d="M0 0h400v250H0zM9 9v232h382V9z" fill="url(#airmail)" fill-rule="evenodd"/>
+          <g fill="#27456f"><rect x="26" y="27" width="92" height="33"/><text x="72" y="41" fill="#f4f1e6" font-size="12" font-weight="700" text-anchor="middle">By air mail</text><text x="72" y="54" fill="#f4f1e6" font-size="10.5" text-anchor="middle">Nepal</text></g>
+          <g transform="rotate(1.5 338 60)">
+            <rect x="306" y="24" width="64" height="76" fill="#fffdf6" stroke="#f4f1e6" stroke-width="5" stroke-dasharray="0 7.4" stroke-linecap="round"/>
+            <rect x="312" y="30" width="52" height="64" fill="#9f141b"/>
+            <path d="m312 82 15-24 7 9 11-20 19 33v14h-52z" fill="#fffdf6"/><path d="m345 47-7 13 5 3 3-4 4 5 3-3z" fill="#27456f" opacity=".55"/>
+            <text x="338" y="42" fill="#fffdf6" font-size="10" font-weight="700" text-anchor="middle">Nepal</text>
+          </g>
+          <g fill="none" stroke="#1b1918" stroke-width="1.5" opacity=".62"><circle cx="284" cy="74" r="25"/><circle cx="284" cy="74" r="17"/><path d="M304 58q9-6 18 0t18 0 18 0M308 67q9-6 18 0t18 0 18 0M309 76q9-6 18 0t18 0 18 0"/></g>
+          <g class="hand" fill="#1b1918"><text x="112" y="138" font-size="33">Da Gurkha</text><text x="112" y="168" font-size="21">114 South Road</text><text x="112" y="192" font-size="21">Waterloo, Liverpool</text><text x="112" y="216" font-size="21">England</text></g>
+        </svg>
+      </div>
+    </div>
+  </template>
 
   <script src="/src/home.js"></script>
 </body>

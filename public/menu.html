@@ -55,11 +55,10 @@
           <a href="/">Home</a>
           <a href="/menu" aria-current="page">Menu</a>
           <a href="/contact">Contact</a>
-          <a class="nav-phone" href="tel:+441519490312">
-            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 3h4l2 5-3 2a16 16 0 0 0 7 7l2-3 5 2v4a2 2 0 0 1-2 2C10 21 3 14 2 5a2 2 0 0 1 2-2Z"/></svg>
-            0151 949 0312
-          </a>
-          <a class="nav-book" href="/contact#booking">Book a table</a>
+          <span class="nav-social">
+            <a href="https://www.facebook.com/profile.php?id=61563020801861" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M14 22v-8.2h2.9l.5-3.6H14V8c0-1.1.4-1.8 1.9-1.8h1.7V3c-.5-.1-1.5-.2-2.5-.2-2.9 0-4.8 1.7-4.8 4.8v2.6H7.2v3.6h3.1V22z"/></svg><span>Facebook</span></a>
+            <a href="https://www.instagram.com/gurkhasliverpool/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg><span>Instagram</span></a>
+          </span>
         </nav>
         <div class="masthead">
           <span class="ear ear-logo"><span class="knives" aria-hidden="true"></span></span>
@@ -81,13 +80,16 @@
 
     <nav class="index" aria-label="Menu sections">
       <div class="wrap">
+        <div class="index-links">
         <a href="#starters">Starters</a>
         <a href="#main-courses">Main courses</a>
         <a href="#fresh-grill">From the grill</a>
         <a href="#chef-specials">Chef specials</a>
-        <a href="#rice-sides">Rice, breads and sides</a>
+        <a href="#rice-sides">Rice and sides</a>
         <a href="#vegan">Vegan</a>
         <a href="#kids-menu">Kids</a>
+        </div>
+        <a class="index-book" href="/contact#booking">Book a table</a>
       </div>
     </nav>
 
@@ -98,7 +100,7 @@
           <div class="column">
             <h3>Vegetarian and cheese</h3>
             <ul class="dishes-list">
-              <li><h4>Tarkari Gedi</h4><span class="price">£5.00</span><p>Mixed vegetables with Nepalese street spices. Mild, pan-fried mini balls served with mixed salad leaves.</p></li>
+              <li><div class="print"><img src="/content/home/tarkari-gedi.webp" alt="Tarkari Gedi" width="1000" height="588" loading="lazy"></div><h4>Tarkari Gedi</h4><span class="price">£5.00</span><p>Mixed vegetables with Nepalese street spices. Mild, pan-fried mini balls served with mixed salad leaves.</p></li>
               <li><h4>Samosa Chaat</h4><span class="price">£5.50</span><p>Crispy samosas, broken and layered with spicy warm chickpeas, topped with tangy tamarind chutney and salad leaves.</p></li>
               <li><h4>Chilli Paneer</h4><span class="price">£7.00</span><p>Fresh paneer cooked with Nepalese street spices, peppers and onions in a hot and sweet honey-glazed garlic sauce.</p></li>
               <li><h4>Veg Momo</h4><span class="price">£5.00</span><p>Steamed dumplings filled with freshly chopped vegetables, Nepalese herbs and spices.</p></li>
@@ -123,7 +125,7 @@
           <div class="column">
             <h3>Sekuwa, from the clay oven</h3>
             <ul class="dishes-list">
-              <li><h4>Da Gurkha Sharing Platter</h4><span class="price">£12.95</span><p>Two lamb chops, two pieces of poleko chicken and two king prawns, cooked in the clay oven and served sizzling.</p></li>
+              <li><div class="print"><img src="/content/home/sharing-platter-wide.webp" alt="Da Gurkha Sharing Platter" width="1000" height="589" loading="lazy"></div><h4>Da Gurkha Sharing Platter</h4><span class="price">£12.95</span><p>Two lamb chops, two pieces of poleko chicken and two king prawns, cooked in the clay oven and served sizzling.</p></li>
               <li><h4>Lamb Sekuwa</h4><span class="price">£6.95</span><p>Lamb marinated in herbs, spices, garlic and ginger, cooked in the clay oven.</p></li>
               <li><h4>Lamb Kabab</h4><span class="price">£6.00</span><p>Marinated in herbs, spices, garlic and ginger, cooked in the clay oven.</p></li>
               <li><h4>Chicken Poleko</h4><span class="price">£6.50</span><p>Chicken marinated in herbs, spices, garlic and ginger, cooked in the clay oven.</p></li>
@@ -151,10 +153,7 @@
           </tbody>
           <tbody>
             <tr class="group"><th colspan="7" scope="rowgroup">Indian choices</th></tr>
-              <tr><th scope="row"><div>Korma</div></th><td data-kind="Mixed veg">£8.95</td><td data-kind="Paneer">£9.95</td><td data-kind="Chicken">£10.95</td><td data-kind="Lamb">£12.50</td><td data-kind="Fish">£12.95</td><td data-kind="Prawns">£14.95</td></tr>
-              <tr><th scope="row"><div>Tikka Masala</div></th><td data-kind="Mixed veg">£8.95</td><td data-kind="Paneer">£9.95</td><td data-kind="Chicken">£10.95</td><td data-kind="Lamb">£12.50</td><td data-kind="Fish">£12.95</td><td data-kind="Prawns">£14.95</td></tr>
-              <tr><th scope="row"><div>Madras</div></th><td data-kind="Mixed veg">£8.95</td><td data-kind="Paneer">£9.95</td><td data-kind="Chicken">£10.95</td><td data-kind="Lamb">£12.50</td><td data-kind="Fish">£12.95</td><td data-kind="Prawns">£14.95</td></tr>
-              <tr><th scope="row"><div>Vindaloo</div></th><td data-kind="Mixed veg">£8.95</td><td data-kind="Paneer">£9.95</td><td data-kind="Chicken">£10.95</td><td data-kind="Lamb">£12.50</td><td data-kind="Fish">£12.95</td><td data-kind="Prawns">£14.95</td></tr>
+              <tr class="indian"><th scope="row">Korma, Tikka Masala, Madras or Vindaloo</th><td data-kind="Mixed veg">£8.95</td><td data-kind="Paneer">£9.95</td><td data-kind="Chicken">£10.95</td><td data-kind="Lamb">£12.50</td><td data-kind="Fish">£12.95</td><td data-kind="Prawns">£14.95</td></tr>
           </tbody>
         </table>
       </div>
@@ -175,7 +174,7 @@
             </div>
             <div class="column">
               <ul class="dishes-list">
-                <li><div class="print"><img src="/content/home/lamb-chops.webp" alt="Grilled lamb chops" width="900" height="620" loading="lazy"></div><h4>Grilled Lamb Chops</h4><span class="price">£13.50</span><p>Marinated with Nepalese herbs and spices, char-grilled and served on a sizzling platter.</p></li>
+                <li><div class="print"><img src="/content/home/lamb-chops-full.webp" alt="Grilled lamb chops" width="900" height="900" loading="lazy"></div><h4>Grilled Lamb Chops</h4><span class="price">£13.50</span><p>Marinated with Nepalese herbs and spices, char-grilled and served on a sizzling platter.</p></li>
                 <li><h4>Grilled Tiger Prawns</h4><span class="price">£19.95</span><p>Five jumbo king prawns marinated in fresh Nepalese herbs and spices with a touch of lime juice, served sizzling.</p></li>
               </ul>
             </div>
@@ -240,9 +239,10 @@
       <div class="wrap">
         <h2>Vegan menu</h2>
         <div class="columns">
-          <div class="column widest">
+          <div class="column vegan-starters">
             <h3>Starters</h3>
-            <ul class="dishes-list three">
+            <ul class="dishes-list four">
+              <li class="photo"><div class="print"><img src="/content/home/pani-puri-full.webp" alt="Fulki (Pani Puri)" width="900" height="667" loading="lazy"></div></li>
               <li><h4>Fulki (Pani Puri)</h4><span class="price">£5.00</span><p>Small, crispy, hollow pastry shells filled with spiced potatoes and chickpeas, dunked in spicy, tangy water.</p></li>
               <li><h4>Vegan Momo</h4><span class="price">£5.00</span><p>Crescent-shaped steamed dumplings filled with mixed vegetables, served with szechuan sauce.</p></li>
               <li><h4>Singada Chaat (Samosa)</h4><span class="price">£5.50</span><p>Pan-fried pastry filled with potatoes, peas, spices and herbs, topped with a chickpea mixture.</p></li>
@@ -250,6 +250,8 @@
               <li><h4>Chana Chatpata</h4><span class="price">£5.00</span><p>Chickpeas tempered with garlic, ginger, tomato and chillies, served with salad.</p></li>
               <li><h4>Ramche Kerau Aloo</h4><span class="price">£5.00</span><p>Mixed peppers, peas and potatoes in Nepalese hot garlic sauce, served with salad leaves.</p></li>
             </ul>
+          </div>
+          <div class="column widest vegan-mains">
             <h3>Mains</h3>
             <ul class="dishes-list three">
               <li><h4>Dal, Bhat Tarkari</h4><span class="price">£11.95</span><p>A complete Nepalese vegetarian meal: lentils, mixed vegetables and basmati rice.</p></li>
@@ -264,7 +266,6 @@
             </ul>
           </div>
           <div class="column vegan-side">
-            <div class="print"><img src="/content/home/pani-puri.webp" alt="Pani Puri" width="1000" height="651" loading="lazy"></div>
             <h3>Rice, breads and potatoes</h3>
             <ul class="dishes-list">
               <li><h4>Gurkha Rice</h4><span class="price">£3.50</span><p>Basmati rice with a touch of garlic and spring onion.</p></li>

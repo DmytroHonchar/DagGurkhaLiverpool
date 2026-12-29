@@ -1,12 +1,12 @@
 (function () {
   // Marks the section being read in the bar at the top
-  const bar = document.querySelector('.index .wrap');
+  const bar = document.querySelector('.index-links');
   const links = [...bar.querySelectorAll('a')];
   const sections = links.map(link => document.querySelector(link.hash));
   let current;
 
   function mark() {
-    const line = bar.parentElement.offsetHeight + window.innerHeight * 0.25;
+    const line = bar.closest('.index').offsetHeight + window.innerHeight * 0.25;
     const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
     let found = -1;
     sections.forEach((section, i) => {
@@ -24,8 +24,16 @@
       else link.removeAttribute('aria-current');
     });
     // On phones the bar scrolls sideways, so keep the marked link in view
-    if (links[found]) bar.scrollTo({ left: links[found].offsetLeft - bar.clientWidth / 3 });
+    if (links[found]) bar.scrollTo({ left: links[found].offsetLeft - (bar.clientWidth - links[found].offsetWidth) / 2 });
   }
+
+  // Fade the side where more links are waiting
+  function fade() {
+    bar.classList.toggle('more-left', bar.scrollLeft > 4);
+    bar.classList.toggle('more-right', bar.scrollLeft + bar.clientWidth < bar.scrollWidth - 4);
+  }
+  bar.addEventListener('scroll', fade, { passive: true });
+  window.addEventListener('resize', fade);
 
   let waiting = false;
   function queue() {
@@ -37,4 +45,5 @@
   window.addEventListener('resize', queue);
   window.addEventListener('hashchange', queue);
   mark();
+  fade();
 })();
