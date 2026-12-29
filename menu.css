@@ -1,0 +1,556 @@
+/* Da Gurkha — menu page. Shared styles are in home.css */
+
+/* ================= Section bar ================= */
+.index {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: var(--paper) url('/DagGurkhaLiverpool/content/home/grain.svg');
+  border-block: 1px solid var(--ink);
+}
+
+.index .wrap {
+  display: flex;
+  gap: clamp(16px, 3vw, 44px);
+}
+
+.index-links {
+  position: relative;
+  display: flex;
+  flex: 1;
+  justify-content: space-between;
+  gap: 24px;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+/* Words fade out where the bar goes on, so it shows that it scrolls */
+.index-links.more-right {
+  mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent);
+}
+
+.index-links.more-left {
+  mask-image: linear-gradient(90deg, transparent, #000 28px);
+}
+
+.index-links.more-left.more-right {
+  mask-image: linear-gradient(90deg, transparent, #000 28px calc(100% - 28px), transparent);
+}
+
+.index .index-book::after {
+  content: '';
+  position: absolute;
+  inset: -7px 0;
+}
+
+.index .index-book {
+  position: relative;
+  align-self: center;
+  padding: 6px 14px 5px;
+  border: 0;
+  background: var(--red);
+  color: #fff;
+}
+
+.index .index-book:hover {
+  background: var(--ink);
+  color: #fff;
+}
+
+.index a {
+  flex: none;
+  padding: 11px 0 9px;
+  border-bottom: 3px solid transparent;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.index a:hover {
+  color: var(--red);
+}
+
+.index a[aria-current] {
+  border-color: var(--red);
+  color: var(--red);
+}
+
+.index a:focus-visible {
+  outline-offset: -3px;
+}
+
+/* ================= Courses ================= */
+.course {
+  padding: 30px 0 56px;
+}
+
+.course,
+.half,
+#kids-menu {
+  scroll-margin-top: 44px;
+}
+
+/* No space of its own above the heading, so it stops lower under the bar */
+.half {
+  scroll-margin-top: 72px;
+}
+
+.course h2 {
+  margin-bottom: 16px;
+}
+
+.red {
+  --sheet: var(--red);
+  --rule: rgba(255, 255, 255, 0.45);
+  color: #fff;
+}
+
+.black {
+  --sheet: #1b1918;
+  --rule: rgba(255, 255, 255, 0.32);
+  color: #f3f1ea;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: calc(var(--col) * 2);
+}
+
+.column {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+/* The thin line between newspaper columns */
+.column + .column::before,
+.half + .half::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 calc(var(--col) * -1);
+  border-left: 1px solid var(--rule);
+}
+
+.wide {
+  grid-column: span 2;
+}
+
+.widest {
+  grid-column: span 3;
+}
+
+.column > h3 {
+  padding-bottom: 7px;
+  border-bottom: 1px solid currentColor;
+}
+
+.dishes-list {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+/* Columns end on the same line: the dishes share the spare space */
+.dishes-list > li {
+  flex: 1 0 auto;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-content: start;
+  gap: 2px 14px;
+  padding: 11px 0 12px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.dishes-list > li:last-child {
+  border-bottom: 0;
+}
+
+.pair,
+.three {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: calc(var(--col) * 2);
+}
+
+.three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* Vegan starters: the photo stands beside its dish, two rows high */
+.four {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: calc(var(--col) * 2);
+}
+
+.dishes-list > .photo {
+  grid-row: span 2;
+  border-bottom: 0;
+}
+
+.four > li:nth-last-child(-n + 3) {
+  border-bottom: 0;
+}
+
+.vegan-starters {
+  grid-column: 1 / -1;
+  margin-bottom: 16px;
+}
+
+.vegan-mains::before {
+  display: none;
+}
+
+/* A long list of small sides: tighter, so the mains beside it stay close together */
+.vegan-side .dishes-list > li {
+  padding: 8px 0;
+}
+
+.vegan-side .dishes-list > li:first-child {
+  padding-top: 11px;
+}
+
+.pair > li:nth-last-child(2) {
+  border-bottom: 0;
+}
+
+.dishes-list + h3 {
+  margin-top: 14px;
+}
+
+.three > li:nth-last-child(-n + 3) {
+  border-bottom: 0;
+}
+
+h4 {
+  margin: 0;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.25;
+  letter-spacing: -0.005em;
+}
+
+.dishes-list p {
+  grid-column: 1 / -1;
+  line-height: 1.36;
+  text-wrap: pretty;
+}
+
+.dishes-list .sizes {
+  margin-top: 3px;
+  font-weight: 600;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+/* Dish photos keep their own shape, so the whole plate always shows */
+.dishes-list .print {
+  grid-column: 1 / -1;
+  margin-bottom: 8px;
+}
+
+.dishes-list .print > img {
+  position: static;
+  height: auto;
+}
+
+/* ================= Price table ================= */
+.prices {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.prices th,
+.prices td {
+  padding: 9px 0 8px 18px;
+  border-bottom: 1px solid var(--rule);
+  font-weight: 600;
+  text-align: right;
+  vertical-align: baseline;
+  white-space: nowrap;
+}
+
+.prices th:first-child {
+  padding-left: 0;
+  text-align: left;
+  white-space: normal;
+}
+
+.prices thead th {
+  padding-block: 0 7px;
+  border-color: #fff;
+}
+
+.prices tbody th {
+  font-size: 20px;
+  line-height: 1.25;
+}
+
+.prices th div {
+  display: grid;
+  grid-template-columns: 8.2em 1fr;
+  align-items: baseline;
+}
+
+.prices th span {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.4;
+  text-wrap: pretty;
+}
+
+.prices td {
+  width: 7.2%;
+  min-width: 74px;
+  font-size: 17px;
+}
+
+.prices tbody tr:not(.group):hover {
+  background: rgba(0, 0, 0, 0.16);
+}
+
+.prices .group th {
+  padding-top: 26px;
+  border-color: #fff;
+  font-size: 16px;
+}
+
+/* ================= Grill and specials ================= */
+.halves {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: calc(var(--col) * 2);
+}
+
+.half {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.half .columns {
+  flex: 1;
+  grid-template-columns: 1fr 1fr;
+}
+
+#fresh-grill .dishes-list {
+  border-top: 1px solid currentColor;
+}
+
+.column:has(.motto) .dishes-list {
+  flex: none;
+}
+
+.motto {
+  display: grid;
+  flex: 1;
+  align-content: center;
+  margin: 6px 0 0;
+  padding: 18px 16px;
+  border: 4px double var(--red);
+  color: var(--red);
+  text-align: center;
+}
+
+.motto p {
+  font-weight: 600;
+  font-size: clamp(22px, 1.9vw, 28px);
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+.motto footer {
+  padding: 8px 0 0;
+}
+
+/* The bread was photographed on black, so it sits straight on the black sheet */
+.breads {
+  place-self: center;
+  width: 86%;
+  aspect-ratio: 834 / 1500;
+}
+
+.black .print > picture > img {
+  filter: none;
+  mix-blend-mode: lighten;
+  /* The photo ends in the middle of the basket: let both sides sink into the dark */
+  mask-image: linear-gradient(90deg, transparent, #000 9%, #000 88%, transparent);
+}
+
+#kids-menu .ad-link {
+  grid-column: span 2;
+}
+
+/* ================= Tablet ================= */
+@media (max-width: 1080px) {
+  .columns {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 24px;
+  }
+
+  .column:nth-child(odd)::before {
+    display: none;
+  }
+
+  .halves {
+    grid-template-columns: 1fr;
+    row-gap: 34px;
+  }
+
+  .half + .half::before {
+    display: none;
+  }
+
+  .wide,
+  .widest,
+  .vegan-side {
+    grid-column: 1 / -1;
+  }
+
+  .wide::before,
+  .vegan-side::before {
+    display: none;
+  }
+
+  .three {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .three > li:nth-last-child(3) {
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .breads {
+    grid-area: 1 / 2;
+    width: 100%;
+    aspect-ratio: 1024 / 725;
+  }
+
+  .four {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .four > li:nth-last-child(3) {
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .vegan-starters {
+    margin-bottom: 0;
+  }
+
+  .vegan-side .dishes-list > li:nth-child(2) {
+    padding-top: 11px;
+  }
+
+  .vegan-side .dishes-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: calc(var(--col) * 2);
+  }
+
+  .vegan-side li:nth-last-child(2) {
+    border-bottom: 0;
+  }
+
+  /* The curry description goes under its name */
+  .prices th div {
+    display: block;
+  }
+
+  .prices th span {
+    display: block;
+  }
+
+  .prices td,
+  .prices thead th {
+    padding-left: 12px;
+  }
+}
+
+/* ================= Phone ================= */
+@media (max-width: 700px) {
+  .columns,
+  .half .columns,
+  .pair,
+  .three,
+  .four,
+  .vegan-side .dishes-list {
+    grid-template-columns: 1fr;
+  }
+
+  .dishes-list > .photo {
+    padding-bottom: 0;
+  }
+
+  .column::before {
+    display: none;
+  }
+
+  .pair > li:nth-last-child(2),
+  .vegan-side li:nth-last-child(2),
+  .three > li:nth-last-child(-n + 3):not(:last-child),
+  .four > li:nth-last-child(-n + 3):not(:last-child) {
+    border-bottom: 1px solid var(--rule);
+  }
+
+  #fresh-grill .columns {
+    row-gap: 0;
+  }
+
+  .motto {
+    margin-top: 10px;
+  }
+
+  .breads {
+    grid-area: auto;
+  }
+
+  /* Each curry becomes a small block with its six prices */
+  .prices thead {
+    display: none;
+  }
+
+  .prices tr {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px 14px;
+    padding: 13px 0 12px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .prices th,
+  .prices td {
+    width: auto;
+    min-width: 0;
+    padding: 0;
+    border: 0;
+    text-align: left;
+  }
+
+  .prices tbody th {
+    grid-column: 1 / -1;
+  }
+
+  .prices td::before {
+    content: attr(data-kind);
+    display: block;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 1.2;
+  }
+
+  .prices .group {
+    padding: 24px 0 8px;
+    border-color: #fff;
+  }
+
+  .prices .group th {
+    padding: 0;
+  }
+
+  #kids-menu .ad-link {
+    grid-column: auto;
+  }
+}
