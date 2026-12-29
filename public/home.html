@@ -81,8 +81,14 @@
         </nav>
         <div class="masthead with-peaks">
           <div class="peaks" aria-hidden="true">
-            <img class="peaks-rock" src="/content/home/peaks-rock.webp" alt="" width="2656" height="480">
-            <img class="peaks-snow" src="/content/home/peaks-snow.webp" alt="" width="2656" height="480">
+            <picture>
+              <source media="(max-width: 860px)" srcset="/content/home/peaks-rock-phone.webp" width="1062" height="510">
+              <img class="peaks-rock" src="/content/home/peaks-rock.webp" alt="" width="2656" height="480">
+            </picture>
+            <picture>
+              <source media="(max-width: 860px)" srcset="/content/home/peaks-snow-phone.webp" width="1062" height="510">
+              <img class="peaks-snow" src="/content/home/peaks-snow.webp" alt="" width="2656" height="480">
+            </picture>
           </div>
           <span class="ear ear-logo"><span class="knives" aria-hidden="true"></span></span>
           <h1 class="name">Da Gurkha</h1>
