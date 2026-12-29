@@ -23,6 +23,14 @@
 
   const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  // ================== Mountains: rise only once every drawing has loaded ==================
+  const peaks = document.querySelector('.peaks');
+  if (peaks) {
+    peaks.classList.add('loading');
+    Promise.allSettled([...peaks.children].map(img => img.decode()))
+      .then(() => peaks.classList.remove('loading'));
+  }
+
   // ================== Photos and headings appear like the front page text ==================
   if (!still) {
     const watch = new Map();
