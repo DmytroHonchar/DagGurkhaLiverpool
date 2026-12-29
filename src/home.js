@@ -27,7 +27,7 @@
   const peaks = document.querySelector('.peaks');
   if (peaks) {
     peaks.classList.add('loading');
-    Promise.allSettled([...peaks.children].map(img => img.decode()))
+    Promise.allSettled([...peaks.querySelectorAll('img')].map(img => img.decode()))
       .then(() => peaks.classList.remove('loading'));
   }
 
