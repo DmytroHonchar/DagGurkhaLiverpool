@@ -7,6 +7,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Menu - Da Gurkha | Authentic Himalayan Cuisine in Liverpool</title>
+    <meta name="theme-color" content="#131010">
+    <link rel="preload" as="font" type="font/woff2" href="/font-family/Khand-600.woff2" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/font-family/Lekhana%20Regular.woff2" crossorigin>
+    <link rel="stylesheet" href="home.css">
     <link rel="stylesheet" href="menu.css">
     <link rel="icon" href="/content/fav-ico.ico" type="image/x-icon">
     
@@ -42,788 +46,275 @@
     }
     </script>
 </head>
+<body class="inner">
+  <a class="skip-link" href="#starters">Skip to the menu</a>
 
-<body>
-    <header>
-        <a href="/contact" class="hidden-link">
-          <img class="momo-sticker" src="/content/logo.svg" alt="Logo" style="width: 65px;">
-        </a>
-        <nav>
-            <a href="/">Home</a>
-          <a href="/menu">Menu</a>
-          <a href="/contact">Contact</a>
-        </nav>
-        <div class="media">
-          <a href="https://www.facebook.com/profile.php?id=61563020801861" target="_blank">
-            <img src="/content/facebook.png" alt="Facebook" width="30px">
-          </a>
-          <a href="https://www.instagram.com/gurkhasliverpool/" target="_blank">
-            <img src="/content/instagram.png" alt="Instagram" width="30px">
-          </a>
-        </div>
-        <!-- Mobile Menu Icon (visible on mobile via CSS) -->
-        <div class="menu-icon">
-          <img src="/content/more.png" alt="Menu Icon" style="width:30px;">
-        </div>
-      </header>
-
-      <!-- Navigation Overlay -->
-  <div class="nav-overlay">
-    <span class="close-btn">&times;</span>
-    <nav>
-          <a href="/menu" class="hidden-link">
-                <img class="cannoli-sticker" src="/content/drop.ico.svg" alt="Cannoli" style="width: 75px;" >
-            </a>
-      <a href="/">Home</a>
-      <a href="/menu">Menu</a>
-      <a href="/contact">Contact</a>
+  <main id="main">
+    <header class="page-head menu-head">
+      <nav class="site-nav" aria-label="Main">
+      <div class="wrap">
+        <a class="brand" href="/">da gurkha</a>
+        <a href="/">Home</a>
+        <a href="/menu" aria-current="page">Menu</a>
+        <a href="/contact">Contact</a>
+        <span class="status"><strong data-status>Dine in with us</strong> <span data-open>Tuesday to Sunday</span></span>
+        <a class="social" href="https://www.facebook.com/profile.php?id=61563020801861" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M14 22v-8.2h2.9l.5-3.6H14V8c0-1.1.4-1.8 1.9-1.8h1.7V3c-.5-.1-1.5-.2-2.5-.2-2.9 0-4.8 1.7-4.8 4.8v2.6H7.2v3.6h3.1V22z"/></svg></a>
+        <a class="social" href="https://www.instagram.com/gurkhasliverpool/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a>
+      </div>
     </nav>
-  </div>
+      <div class="wrap">
+        <!-- Two crossed knives, like on the sign. Phones have a steeper cross of their own -->
+        <div class="head-knives">
+          <img class="head-second" src="/content/home/khukuri.webp" alt="" width="2600" height="611" loading="lazy">
+          <picture>
+            <source media="(max-width: 760px)" srcset="/content/home/khukuri-left.webp" width="1140" height="1052">
+            <img class="head-knife" src="/content/home/khukuri.webp" alt="" width="2600" height="611" fetchpriority="high">
+          </picture>
+          <img class="head-front" src="/content/home/khukuri-right.webp" alt="" width="1140" height="1052" loading="lazy">
+        </div>
+        <h1>Our menu</h1>
+        <p class="intro">We serve our food fresh at the table, so there is no takeaway. If you have a food allergy or intolerance, please speak with our staff about the ingredients before you order.</p>
+      </div>
+    </header>
 
-  <!-- Main Content -->
-  <main class="menu-page">
-    <section class="menu-header">
-        <h1>Our Menu</h1>
-        <p>
-          Experience authentic Himalayan cuisine. 
-        </p>
-        <!-- <a href="/order" class="button">Order now</a> -->
-      </section>
+    <nav class="index" aria-label="Menu sections">
+      <div class="wrap">
+        <div class="index-links">
+        <a href="#starters">Starters</a>
+        <a href="#main-courses">Main courses</a>
+        <a href="#fresh-grill">From the grill</a>
+        <a href="#chef-specials">Chef specials</a>
+        <a href="#rice-sides">Rice and sides</a>
+        <a href="#vegan">Vegan</a>
+        <a href="#kids-menu">Kids</a>
+        </div>
+        <a class="index-book" href="/contact#booking">Book<span>&nbsp;a table</span></a>
+      </div>
+    </nav>
 
-      
-    <!-- Tab Buttons -->
-    <section class="menu-tabs">
-      <button class="tab-btn active" data-target="starters">Starters</button>
-      <button class="tab-btn" data-target="main-courses">Main Courses</button>
-      <button class="tab-btn" data-target="fresh-grill">Fresh from Grill</button>
-      <button class="tab-btn" data-target="chef-specials">Chef Specials</button>
-      <button class="tab-btn" data-target="rice-sides">Rice, Breads &amp; Sides</button>
-      <button class="tab-btn" data-target="kids-menu">Kids Menu</button>
-      <button class="tab-btn" data-target="vegan">Vegan</button>
+    <section class="course first on-cream" id="starters">
+      <div class="wrap">
+        <div data-slice><h2>Starters</h2></div>
+        <div class="columns">
+          <div class="column">
+            <h3>Vegetarian and cheese</h3>
+            <ul class="dishes-list">
+              <li><div class="photo-box"><img src="/content/home/tarkari-gedi.webp" alt="Tarkari Gedi" width="1000" height="588" loading="lazy"></div><h4>Tarkari Gedi</h4><span class="price">£5.00</span><p>Mixed vegetables with Nepalese street spices. Mild, pan-fried mini balls served with mixed salad leaves.</p></li>
+              <li><h4>Samosa Chaat</h4><span class="price">£5.50</span><p>Crispy samosas, broken and layered with spicy warm chickpeas, topped with tangy tamarind chutney and salad leaves.</p></li>
+              <li><h4>Chilli Paneer</h4><span class="price">£7.00</span><p>Fresh paneer cooked with Nepalese street spices, peppers and onions in a hot and sweet honey-glazed garlic sauce.</p></li>
+              <li><h4>Veg Momo</h4><span class="price">£5.00</span><p>Steamed dumplings filled with freshly chopped vegetables, Nepalese herbs and spices.</p></li>
+            </ul>
+          </div>
+          <div class="column">
+            <h3>Fish and seafood</h3>
+            <ul class="dishes-list">
+              <li><div class="photo-box"><img src="/content/home/tareko-machha.webp" alt="Tareko Machha" width="1000" height="589" loading="lazy"></div><h4>Tareko Machha</h4><span class="price">£6.95</span><p>Halibut fillet marinated with Himalayan herbs and spices, dipped in gram flour, pan-fried and served with tartar sauce.</p></li>
+              <li><h4>Fish Cake</h4><span class="price">£6.50</span><p>Light, tender fish seasoned with fresh herbs and aromatic spices, gently pan-fried to a golden finish.</p></li>
+              <li><h4>Prawn Putali</h4><span class="price">£7.50</span><p>King prawns marinated with herbs, spices, ginger, garlic and lemon juice, dipped in rice flour and pan-fried.</p></li>
+            </ul>
+          </div>
+          <div class="column">
+            <h3>Momos and specials</h3>
+            <ul class="dishes-list">
+              <li><div class="photo-box"><img src="/content/home/chicken-momo.webp" alt="Chicken Momo" width="993" height="584" loading="lazy"></div><h4>Chicken Momo</h4><span class="price">£5.50</span><p>Steamed chicken parcels served with szechuan sauce.</p></li>
+              <li><h4>Momo Soup / Chilli</h4><span class="price">£6.50 / £6.00</span><p>Classic dumplings served in a soup or tossed in chilli sauce.</p></li>
+              <li><h4>Ramche Special</h4><span class="price">from £5.00</span><p>Cooked with Nepalese street spices, peppers and onions in a hot and sweet honey-glazed tangy garlic sauce.</p><p class="sizes">Mushroom £5.00, chicken £6.50, fish £7.00, prawn £7.50</p></li>
+            </ul>
+          </div>
+          <div class="column">
+            <h3>Sekuwa, from the clay oven</h3>
+            <ul class="dishes-list">
+              <li><div class="photo-box"><img src="/content/home/sharing-platter-wide.webp" alt="Da Gurkha Sharing Platter" width="1000" height="589" loading="lazy"></div><h4>Da Gurkha Sharing Platter</h4><span class="price">£12.95</span><p>Two lamb chops, two pieces of poleko chicken and two king prawns, cooked in the clay oven and served sizzling.</p></li>
+              <li><h4>Lamb Sekuwa</h4><span class="price">£6.95</span><p>Lamb marinated in herbs, spices, garlic and ginger, cooked in the clay oven.</p></li>
+              <li><h4>Lamb Kabab</h4><span class="price">£6.00</span><p>Marinated in herbs, spices, garlic and ginger, cooked in the clay oven.</p></li>
+              <li><h4>Chicken Poleko</h4><span class="price">£6.50</span><p>Chicken marinated in herbs, spices, garlic and ginger, cooked in the clay oven.</p></li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- Menu Container -->
-<section class="menu-container">
-      
-      <div class="menu-section" id="starters">
-        <h2>STARTERS</h2>
-        
-        <div class="menu-category">
-          <h3>Vegetarian &amp; Cheese</h3>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Tarkari Gedi</h4>
-              <span class="price">£5.00</span>
-            </div>
-            <p>Mixed vegetables with Nepalese street spices, mild pan fried mini balls served with mix salad leaves.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Samosa Chaat</h4>
-              <span class="price">£5.50</span>
-            </div>
-            <p>Crispy samosas broken and layered with spicy warm chickpea, topped with tangy tamarind chutney and salad leaves.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Chilli Paneer</h4>
-              <span class="price">£7.00</span>
-            </div>
-            <p>Fresh Paneer cooked with Nepalese street spices, peppers, onions, hot and sweet honey glazed garlic sauce.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Veg Momo</h4>
-              <span class="price">£5.00</span>
-            </div>
-            <p>Freshly chopped mix vegies with Nepalese Herbs and spices filling. Steamed.</p>
-          </div>
-        </div>
+    <section class="cut course on-red" id="main-courses">
+      <div class="wrap">
+        <div data-slice><h2>Main courses</h2></div>
+        <table class="prices">
+          <thead>
+            <tr><th scope="col">Choose your curry</th><th scope="col">Mixed veg</th><th scope="col">Paneer</th><th scope="col">Chicken</th><th scope="col">Lamb</th><th scope="col">Fish</th><th scope="col">Prawns</th></tr>
+          </thead>
+          <tbody>
+              <!-- "shared" rows show on phones only: one price list for all the curries under it -->
+              <tr class="shared"><th scope="rowgroup">Very mild to medium curries</th><td data-kind="Mixed veg">£8.95</td><td data-kind="Paneer">£9.95</td><td data-kind="Chicken">£10.95</td><td data-kind="Lamb">£12.50</td><td data-kind="Fish">£12.95</td><td data-kind="Prawns">£14.95</td></tr>
+              <tr><th scope="row"><div>Lumbini <span>Very mild. Cashew nuts, cream, honey and butter. Good for children to share.</span></div></th><td data-kind="Mixed veg">£8.95</td><td data-kind="Paneer">£9.95</td><td data-kind="Chicken">£10.95</td><td data-kind="Lamb">£12.50</td><td data-kind="Fish">£12.95</td><td data-kind="Prawns">£14.95</td></tr>
+              <tr><th scope="row"><div>Nauni Ghiu <span>Very mild to mild. Cooked in the clay oven with cashew nuts, cream, plum tomatoes and a touch of butter.</span></div></th><td data-kind="Mixed veg">£8.95</td><td data-kind="Paneer">£9.95</td><td data-kind="Chicken">£10.95</td><td data-kind="Lamb">£12.50</td><td data-kind="Fish">£12.95</td><td data-kind="Prawns">£14.95</td></tr>
+              <tr><th scope="row"><div>Bhutwa <span>Mild to medium. A classic Nepalese main with onion, tomato, garlic, ginger and spices.</span></div></th><td data-kind="Mixed veg">£8.95</td><td data-kind="Paneer">£9.95</td><td data-kind="Chicken">£10.95</td><td data-kind="Lamb">£12.50</td><td data-kind="Fish">£12.95</td><td data-kind="Prawns">£14.95</td></tr>
+              <tr><th scope="row"><div>Tama Sathma <span>Mild to medium. Homemade Nepalese bamboo shoot curry sauce.</span></div></th><td data-kind="Mixed veg">£8.95</td><td data-kind="Paneer">£9.95</td><td data-kind="Chicken">£10.95</td><td data-kind="Lamb">£12.50</td><td data-kind="Fish">£12.95</td><td data-kind="Prawns">£14.95</td></tr>
+              <tr><th scope="row"><div>Hariyo Pariyo <span>Mild to medium. Baby spinach, dill, mint and a touch of ginger, finished with double cream.</span></div></th><td data-kind="Mixed veg">£8.95</td><td data-kind="Paneer">£9.95</td><td data-kind="Chicken">£10.95</td><td data-kind="Lamb">£12.50</td><td data-kind="Fish">£12.95</td><td data-kind="Prawns">£14.95</td></tr>
+              <tr class="shared"><th scope="rowgroup">Medium to hot curries</th><td data-kind="Mixed veg">£9.95</td><td data-kind="Paneer">£10.50</td><td data-kind="Chicken">£11.50</td><td data-kind="Lamb">£12.95</td><td data-kind="Fish">£13.50</td><td data-kind="Prawns">£15.50</td></tr>
+              <tr><th scope="row"><div>Dhorpatton <span>Medium to hot. Western Nepalese dish with green chillies and fenugreek leaves in a dark, thick sauce.</span></div></th><td data-kind="Mixed veg">£9.95</td><td data-kind="Paneer">£10.50</td><td data-kind="Chicken">£11.50</td><td data-kind="Lamb">£12.95</td><td data-kind="Fish">£13.50</td><td data-kind="Prawns">£15.50</td></tr>
+              <tr><th scope="row"><div>Jeere Khurssni <span>Medium to hot. Chopped chillies, tomato, mixed peppers, garlic and ginger in a thick, spicy sauce.</span></div></th><td data-kind="Mixed veg">£9.95</td><td data-kind="Paneer">£10.50</td><td data-kind="Chicken">£11.50</td><td data-kind="Lamb">£12.95</td><td data-kind="Fish">£13.50</td><td data-kind="Prawns">£15.50</td></tr>
+          </tbody>
+          <tbody>
+            <tr class="group"><th colspan="7" scope="rowgroup">Indian choices</th></tr>
+              <tr class="indian"><th scope="row">Korma, Tikka Masala, Madras or Vindaloo</th><td data-kind="Mixed veg">£8.95</td><td data-kind="Paneer">£9.95</td><td data-kind="Chicken">£10.95</td><td data-kind="Lamb">£12.50</td><td data-kind="Fish">£12.95</td><td data-kind="Prawns">£14.95</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
 
-        <div class="menu-category">
-          <h3>Machha / Seafoods</h3>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Fish Cake</h4>
-              <span class="price">£6.50</span>
+    <section class="cut cut-up course on-coal">
+      <div class="wrap halves">
+        <div class="half" id="fresh-grill">
+          <div data-slice><h2>Fresh from the grill</h2></div>
+          <div class="columns">
+            <div class="column">
+              <ul class="dishes-list">
+                <li><h3>Grilled Meat Mix</h3><span class="price">£14.95</span><p>Two lamb chops, two pieces of poleko chicken and two king prawns, cooked in the clay oven and served sizzling.</p></li>
+                <li><h3>Grilled Kebab and Chicken</h3><span class="price">£12.50</span><p>Poleko chicken and Lakuri kebab from the clay oven, on a sizzling platter topped with crunchy salad.</p></li>
+                <li><h3>Grilled Chicken</h3><span class="price">£11.95</span><p>Chicken breast pieces marinated in herbs, spices, garlic and ginger, served sizzling with sauce.</p></li>
+                <li><h3>Grilled Veg Platter with Paneer</h3><span class="price">£11.95</span><p>Nepalese cheese in mild herbs and mixed vegetables with street spices, cooked in the clay oven and served sizzling.</p></li>
+              </ul>
             </div>
-            <p>Light, tender fish seasoned with fresh herbs and aromatic spices, gently pan-fried, golden finish.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Tareko Machha</h4>
-              <span class="price">£6.95</span>
+            <div class="column">
+              <ul class="dishes-list">
+                <li class="side-photo"><div class="photo-box"><img src="/content/home/lamb-chops-full.webp" alt="Grilled lamb chops" width="900" height="900" loading="lazy"></div><h3>Grilled Lamb Chops</h3><span class="price">£13.50</span><p>Marinated with Nepalese herbs and spices, char-grilled and served on a sizzling platter.</p></li>
+                <li><h3>Grilled Tiger Prawns</h3><span class="price">£19.95</span><p>Five jumbo king prawns marinated in fresh Nepalese herbs and spices with a touch of lime juice, served sizzling.</p></li>
+              </ul>
             </div>
-            <p>Halibut fillet marinated with Himalayan herbs and spices, dipped in gram flour, Pan fried, served with tartar sauce.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Prawn Putali</h4>
-              <span class="price">£7.50</span>
-            </div>
-            <p>King prawn marinated with herb and spices, ginger garlic, lemon juice dipped in rice flour. Pan fried.</p>
           </div>
         </div>
+        <div class="half" id="chef-specials">
+          <div data-slice><h2>Chef specials</h2></div>
+          <div class="columns">
+          <div class="column">
+            <h3>Chilli specials, winter warmers</h3>
+            <ul class="dishes-list">
+              <li><h4>King Prawns Kosere Special</h4><span class="price">£16.95</span><p>Sweet and hot sauce of onion, ginger and garlic, blended with half a scotch bonnet.</p></li>
+              <li><h4>Chicken Akbare</h4><span class="price">£13.50</span><p>Marinated with ginger, garlic and Nepalese herbs, with mixed peppers and onion in a breathtaking hot garlic sauce.</p></li>
+              <li><h4>Lamb Dhide</h4><span class="price">£14.95</span><p>Welsh lamb with scotch bonnet, onion, garlic, ginger and a touch of tomato, tempered with cumin. Served with hot garlic sauce.</p></li>
+              <li><h4>Fish Dalle</h4><span class="price">£14.50</span><p>Chunky pieces of halibut with scotch bonnet peppers, pan-fried with Nepalese herbs. Served with hot garlic chilli sauce.</p></li>
+            </ul>
+          </div>
+          <div class="column">
+            <h3>House specials, mild</h3>
+            <ul class="dishes-list">
+              <li><h4>Lamb</h4><span class="price">£14.50</span><p>Leg of lamb on the bone, slow cooked in a sauce of mint, dill and baby spinach.</p></li>
+              <li><h4>King Prawns</h4><span class="price">£16.95</span><p>Cooked with white wine, cream and blended cashew nuts in a creamy mild sauce.</p></li>
+            </ul>
+            <blockquote class="motto"><p>“Better to die than be a coward”</p><footer>Motto of the Gurkhas</footer></blockquote>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-        <div class="menu-category">
-          <h3>Momos &amp; Specials</h3>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Chicken Momo</h4>
-              <span class="price">£5.50</span>
-            </div>
-            <p>Steamed chicken parcel served with szechuan sauce.</p>
+    <section class="cut course on-cream" id="rice-sides">
+      <div class="wrap">
+        <div data-slice><h2>Rice, breads and sides</h2></div>
+        <div class="columns">
+          <div class="column">
+            <h3>Rice, breads and chips</h3>
+            <ul class="dishes-list">
+              <li><h4>Gurkha Rice</h4><span class="price">£3.50</span><p>Fine basmati rice tempered with a touch of garlic and garnished with spring onion.</p></li>
+              <li><h4>Plain Basmati Rice</h4><span class="price">£3.00</span><p>Steamed fine basmati rice.</p></li>
+              <li><h4>Gurkha Bread</h4><span class="price">£3.50</span><p>Flat bread with a touch of garlic, butter and mixed herbs.</p></li>
+              <li><h4>Traditional Flat Bread</h4><span class="price">£3.00</span><p>Plain flat bread cooked in the clay oven with a touch of butter.</p></li>
+              <li><h4>Chips</h4><span class="price">£3.50</span><p>Crispy golden chips.</p></li>
+            </ul>
           </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Momo Soup / Chilli</h4>
-              <span class="price">£6.50 / £6.00</span>
-            </div>
-            <p>Classic dumplings served in a soup or tossed in chilli sauce.</p>
+          <div class="column wide">
+            <h3>Side dishes</h3>
+            <ul class="dishes-list pair">
+              <li><h4>Jhaneko Dal</h4><p>Smokey red lentils tempered with garlic, ginger, tomato, chillies and curry leaves.</p><p class="sizes">Side £5.25, main £8.95</p></li>
+              <li><h4>Dal Nauni Ghiu</h4><p>Black dal, kidney beans and yellow dal with onion, tomato, ginger and garlic, finished with butter and cream.</p><p class="sizes">Side £5.25, main £8.95</p></li>
+              <li><h4>Chana Masala</h4><p>Chickpeas tempered with garlic, ginger, tomato and chillies.</p><p class="sizes">Side £5.25, main £8.95</p></li>
+              <li><h4>Smokey Aubergine</h4><p>Aubergine smoked and mashed, tempered with garlic, ginger, tomato and chillies.</p><p class="sizes">Side £5.25, main £8.95</p></li>
+              <li><h4>Palungo Aloo</h4><p>Sautéed potatoes with light spices, baby spinach, dill, mint and a touch of garlic and ginger.</p><p class="sizes">Side £5.25, main £8.95</p></li>
+              <li><h4>Gurkha Potatoes</h4><span class="price">£3.50</span><p>Sautéed potatoes with light spices and spring onion.</p></li>
+            </ul>
           </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Ramche Special</h4>
-              <span class="price">From £5.00</span>
-            </div>
-            <p>Cooked with Nepalese street spices, peppers, onions, hot and sweet honey glazed tangy garlic sauce.</p>
-            <div class="side-prices">
-                <span>Mushroom: £5.00 | Chicken: £6.50</span><br>
-                <span>Fish: £7.00 | Prawn: £7.50</span>
-            </div>
-          </div>
+          <div class="breads"><picture><source media="(max-width: 760px)" srcset="/content/home/breads-wide-cut.webp" width="1300" height="628"><img src="/content/home/breads-cut.webp" alt="Gurkha Bread and Traditional Flat Bread" width="860" height="1530" loading="lazy"></picture></div>
         </div>
+      </div>
+    </section>
 
-        <div class="menu-category">
-          <h3>Sekuwa (Clay Oven)</h3>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Lamb Kabab</h4>
-              <span class="price">£6.00</span>
-            </div>
-            <p>Marinated in herb, spices & garlic ginger mixed and cooked in a clay oven.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Lamb Sekuwa</h4>
-              <span class="price">£6.95</span>
-            </div>
-            <p>Lamb marinated in herb, spices & garlic ginger mixed and cooked in a clay oven.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Chicken Poleko</h4>
-              <span class="price">£6.50</span>
-            </div>
-            <p>Chicken marinated in herb, spices & garlic ginger mixed and cooked in a clay oven.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Da Gurkha Sharing Platter</h4>
-              <span class="price">£12.95</span>
-            </div>
-            <p>Two lambchops, two poleko chicken, two king prawns cooked in clay oven served in sizzling platter.</p>
+    <section class="cut cut-up course on-red" id="vegan">
+      <div class="vegan-top">
+        <div class="vegan-photo"><img src="/content/home/pani-puri-wide.webp" alt="Fulki (Pani Puri)" width="1560" height="1157" loading="lazy"></div>
+        <div class="wrap">
+          <div data-slice><h2>Vegan menu</h2></div>
+          <div class="column vegan-starters">
+            <h3>Starters</h3>
+            <ul class="dishes-list pair">
+              <li><h4>Fulki (Pani Puri)</h4><span class="price">£5.00</span><p>Small, crispy, hollow pastry shells filled with spiced potatoes and chickpeas, dunked in spicy, tangy water.</p></li>
+              <li><h4>Vegan Momo</h4><span class="price">£5.00</span><p>Crescent-shaped steamed dumplings filled with mixed vegetables, served with szechuan sauce.</p></li>
+              <li><h4>Singada Chaat (Samosa)</h4><span class="price">£5.50</span><p>Pan-fried pastry filled with potatoes, peas, spices and herbs, topped with a chickpea mixture.</p></li>
+              <li><h4>Vegetables Furaulas</h4><span class="price">£5.00</span><p>Mixed vegetables with Nepalese street spices. Mild mini balls topped with medium sauce.</p></li>
+              <li><h4>Chana Chatpata</h4><span class="price">£5.00</span><p>Chickpeas tempered with garlic, ginger, tomato and chillies, served with salad.</p></li>
+              <li><h4>Ramche Kerau Aloo</h4><span class="price">£5.00</span><p>Mixed peppers, peas and potatoes in Nepalese hot garlic sauce, served with salad leaves.</p></li>
+            </ul>
           </div>
         </div>
-        <p class="menu-note">Da Gurkhas serve food fresh at the table, takeaway is not available.</p>
       </div>
+      <div class="wrap">
+        <div class="columns">
+          <div class="column widest vegan-mains">
+            <h3>Mains</h3>
+            <ul class="dishes-list three">
+              <li><h4>Dal, Bhat Tarkari</h4><span class="price">£11.95</span><p>A complete Nepalese vegetarian meal: lentils, mixed vegetables and basmati rice.</p></li>
+              <li><h4>Vegan Sizzling Platter</h4><span class="price">£11.50</span><p>Chilli potatoes, mixed peppers, peas, cabbage, onion, ginger, garlic and veg furaulas on a sizzling platter, topped with salad.</p></li>
+              <li><h4>Bariko Tarkari</h4><span class="price">£8.95</span><p>Mixed vegetable kofta in a hot, tangy garlic sauce with tomato, ginger and spring onion.</p></li>
+              <li><h4>Mushroom Tama Aloo</h4><span class="price">£8.95</span><p>Chopped bamboo shoots, mushrooms and potatoes in a medium hot sauce with a touch of dill and mint.</p></li>
+              <li><h4>Chilli Mushroom</h4><span class="price">£9.00</span><p>Button mushrooms with Nepalese street spices, peppers and onions in a hot garlic and sweet honey sauce.</p></li>
+              <li><h4>Kerau Aloo Pepper</h4><span class="price">£8.95</span><p>Potatoes, green peas and peppers with a touch of onion, garlic and ginger in a medium sauce.</p></li>
+              <li><h4>Palungo Aloo</h4><span class="price">£8.95</span><p>Baby spinach, mint, dill and potatoes with a touch of onion, garlic and ginger.</p></li>
+              <li><h4>Smokey Aubergine</h4><span class="price">£8.95</span><p>Aubergine smoked and mashed, tempered with garlic, ginger, tomato and chillies.</p></li>
+              <li><h4>Jhaneko Dal</h4><span class="price">£8.95</span><p>Smokey lentils tempered with garlic, curry leaves and Nepalese tadka spices.</p></li>
+            </ul>
+          </div>
+          <div class="column vegan-side">
+            <h3>Rice, breads and potatoes</h3>
+            <ul class="dishes-list">
+              <li><h4>Gurkha Rice</h4><span class="price">£3.50</span><p>Basmati rice with a touch of garlic and spring onion.</p></li>
+              <li><h4>Plain Basmati Rice</h4><span class="price">£3.00</span><p>Steamed fine basmati rice.</p></li>
+              <li><h4>Gurkha Bread</h4><span class="price">£3.50</span><p>With a touch of garlic, olive oil and mixed herbs.</p></li>
+              <li><h4>Flat Bread</h4><span class="price">£3.00</span><p>Cooked in the clay oven with a touch of olive oil.</p></li>
+              <li><h4>Gurkha Potatoes</h4><span class="price">£3.50</span><p>Sautéed with light spices and spring onion.</p></li>
+              <li><h4>Chips</h4><span class="price">£3.50</span><p>Crispy golden chips.</p></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<div class="menu-section" id="main-courses" style="display: none;">
-    <h2>MAIN COURSES</h2>
-    
-    <div class="main-course-category">
-      <h3 class="dish-name">Lumbini</h3>
-      <p class="dish-desc">
-        Very mild dishes kids can share with adults. Cooked with blended cashew nuts, cream, honey, butter.
-      </p>
-      <ul class="dish-options">
-        <li><span class="option-name">Mixed-Veg</span><span class="option-price">£8.95</span></li>
-        <li><span class="option-name">Paneer</span><span class="option-price">£9.95</span></li>
-        <li><span class="option-name">Chicken</span><span class="option-price">£10.95</span></li>
-        <li><span class="option-name">Lamb</span><span class="option-price">£12.50</span></li>
-        <li><span class="option-name">Fish</span><span class="option-price">£12.95</span></li>
-        <li><span class="option-name">Prawns</span><span class="option-price">£14.95</span></li>
-      </ul>
-    </div>
-    
-    <div class="main-course-category">
-      <h3 class="dish-name">Bhutwa</h3>
-      <p class="dish-desc">
-        Mild-medium. Classic Nepalese main dish cooked with onion, tomato, garlic, ginger blended with spices.
-      </p>
-      <ul class="dish-options">
-        <li><span class="option-name">Mixed-Veg</span><span class="option-price">£8.95</span></li>
-        <li><span class="option-name">Paneer</span><span class="option-price">£9.95</span></li>
-        <li><span class="option-name">Chicken</span><span class="option-price">£10.95</span></li>
-        <li><span class="option-name">Lamb</span><span class="option-price">£12.50</span></li>
-        <li><span class="option-name">Fish</span><span class="option-price">£12.95</span></li>
-        <li><span class="option-name">Prawns</span><span class="option-price">£14.95</span></li>
-      </ul>
-    </div>
-    
-    <div class="main-course-category">
-      <h3 class="dish-name">Dhorpatton</h3>
-      <p class="dish-desc">
-        Medium/Hot. Exquisite Western Nepalese Dish cooked with blended green chillies, fenugreek leaves, dark thick sauce.
-      </p>
-      <ul class="dish-options">
-        <li><span class="option-name">Mixed-Veg</span><span class="option-price">£9.95</span></li>
-        <li><span class="option-name">Paneer</span><span class="option-price">£10.50</span></li>
-        <li><span class="option-name">Chicken</span><span class="option-price">£11.50</span></li>
-        <li><span class="option-name">Lamb</span><span class="option-price">£12.95</span></li>
-        <li><span class="option-name">Fish</span><span class="option-price">£13.50</span></li>
-        <li><span class="option-name">Prawns</span><span class="option-price">£15.50</span></li>
-      </ul>
-    </div>
-    
-    <div class="main-course-category">
-      <h3 class="dish-name">Tama Sathma</h3>
-      <p class="dish-desc">
-        Mild/medium. Nepalese homemade bamboo shoot cooked curry sauce.
-      </p>
-      <ul class="dish-options">
-        <li><span class="option-name">Mixed-Veg</span><span class="option-price">£8.95</span></li>
-        <li><span class="option-name">Paneer</span><span class="option-price">£9.95</span></li>
-        <li><span class="option-name">Chicken</span><span class="option-price">£10.95</span></li>
-        <li><span class="option-name">Lamb</span><span class="option-price">£12.50</span></li>
-        <li><span class="option-name">Fish</span><span class="option-price">£12.95</span></li>
-        <li><span class="option-name">Prawns</span><span class="option-price">£14.95</span></li>
-      </ul>
-    </div>
-    
-    <div class="main-course-category">
-      <h3 class="dish-name">Nauni Ghiu</h3>
-      <p class="dish-desc">
-        Very mild/mild. Cooked in a clay oven with blended cashew nuts, cream, plum tomatoes, touch of butter.
-      </p>
-      <ul class="dish-options">
-        <li><span class="option-name">Mixed-Veg</span><span class="option-price">£8.95</span></li>
-        <li><span class="option-name">Paneer</span><span class="option-price">£9.95</span></li>
-        <li><span class="option-name">Chicken</span><span class="option-price">£10.95</span></li>
-        <li><span class="option-name">Lamb</span><span class="option-price">£12.50</span></li>
-        <li><span class="option-name">Fish</span><span class="option-price">£12.95</span></li>
-        <li><span class="option-name">Prawns</span><span class="option-price">£14.95</span></li>
-      </ul>
-    </div>
-    
-    <div class="main-course-category">
-      <h3 class="dish-name">Hariyo Pariyo</h3>
-      <p class="dish-desc">
-        Mild/medium. Cooked with baby spinach, dill &amp; mint with touch of ginger, finished with double cream.
-      </p>
-      <ul class="dish-options">
-        <li><span class="option-name">Mixed-Veg</span><span class="option-price">£8.95</span></li>
-        <li><span class="option-name">Paneer</span><span class="option-price">£9.95</span></li>
-        <li><span class="option-name">Chicken</span><span class="option-price">£10.95</span></li>
-        <li><span class="option-name">Lamb</span><span class="option-price">£12.50</span></li>
-        <li><span class="option-name">Fish</span><span class="option-price">£12.95</span></li>
-        <li><span class="option-name">Prawns</span><span class="option-price">£14.95</span></li>
-      </ul>
-    </div>
-    
-    <div class="main-course-category">
-      <h3 class="dish-name">Jeere Khurssni</h3>
-      <p class="dish-desc">
-        Medium/hot. Cooked with Chopped chillies, tomato, mixed peppers, garlic, ginger, in a thick spicy hot sauce.
-      </p>
-      <ul class="dish-options">
-        <li><span class="option-name">Mixed-Veg</span><span class="option-price">£9.95</span></li>
-        <li><span class="option-name">Paneer</span><span class="option-price">£10.50</span></li>
-        <li><span class="option-name">Chicken</span><span class="option-price">£11.50</span></li>
-        <li><span class="option-name">Lamb</span><span class="option-price">£12.95</span></li>
-        <li><span class="option-name">Fish</span><span class="option-price">£13.50</span></li>
-        <li><span class="option-name">Prawns</span><span class="option-price">£15.50</span></li>
-      </ul>
-    </div>
-  </div>
-  
-
-      <div class="menu-section" id="fresh-grill" style="display: none;">
-        <h2>FRESH FROM GRILL</h2>
-        <div class="menu-category">
-          <h3>Grill Selection</h3>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Grilled Veg Platter with Paneer</h4>
-              <span class="price">£11.95</span>
-            </div>
-            <p>Nepalese cheese marinated with mild herbs, mixed vegetables with street spices, cooked in clay oven served in sizzler.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Grilled Chicken</h4>
-              <span class="price">£11.95</span>
-            </div>
-            <p>Fresh Chicken breast pieces marinated in herb, spices & garlic ginger, cooked in a clay oven served in sizzler with sauce.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Grilled Lamb Chops</h4>
-              <span class="price">£13.50</span>
-            </div>
-            <p>Lamb chops marinated with Nepalese herbs and spices char grilled served in sizzling platter.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Grilled Tiger Prawns</h4>
-              <span class="price">£19.95</span>
-            </div>
-            <p>Five pieces of Jumbo king prawns marinated in fresh Nepalese herb and spices with touch of lime juice served in sizzler.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Grilled Meat Mix</h4>
-              <span class="price">£14.95</span>
-            </div>
-            <p>Two lambchops, two poleko chicken, two king prawns, cooked in clay oven served in sizzling platter.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Grilled Kebab and Chicken</h4>
-              <span class="price">£12.50</span>
-            </div>
-            <p>Poleko chicken and Lakuri kebab cooked in clay oven served in sizzling platter topped with crunchy salad.</p>
-          </div>
-        </div>
-        <p class="menu-note">Da Gurkhas serve food fresh at the table, takeaway is not available.</p>
-      </div>
-
-      <div class="menu-section" id="chef-specials" style="display: none;">
-        <h2>CHEF SPECIALS</h2>
-        <div class="menu-category">
-          <h3>Chef Chilli Special (Winter Warmer)</h3>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>King Prawns Kosere Special</h4>
-              <span class="price">£16.95</span>
-            </div>
-            <p>Sweet and hot sauce which consists of onion ginger, garlic with blended half scotch bonnet.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Chicken Akbare</h4>
-              <span class="price">£13.50</span>
-            </div>
-            <p>Marinated with ginger, garlic, Nepalese herbs, mixed peppers and onion, breathtaking hot garlic sauce.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Lamb Dhide</h4>
-              <span class="price">£14.95</span>
-            </div>
-            <p>Welsh lamb cooked with scotch bonnet, onion garlic, ginger touch of tomato tempered with cumin and served with hot garlic sauce.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Fish Dalle</h4>
-              <span class="price">£14.50</span>
-            </div>
-            <p>Chunky pieces of Halibut with scotch bonnet peppers, pan fried with Nepalese herbs. Served with hot garlic chilli sauce.</p>
-          </div>
-        </div>
-        <div class="menu-category">
-          <h3>House Special (Mild)</h3>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Lamb</h4>
-              <span class="price">£14.50</span>
-            </div>
-            <p>Leg of lamb on the bone, slow cooked and served in a sauce which consists of mint, dill and baby spinach leaves.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>King Prawns</h4>
-              <span class="price">£16.95</span>
-            </div>
-            <p>King Prawns cooked with white wine, cream, blended cashew nuts and served with creamy mild sauce.</p>
-          </div>
-        </div>
-        <p class="menu-note">Takeaway is not available for hygiene reasons.</p>
-      </div>
-
-   <div class="menu-section" id="rice-sides" style="display: none;">
-    <h2>RICE, BREADS & SIDE DISHES</h2>
-    
-    <div class="menu-category">
-      <h3>Rice & Breads</h3>
-      <div class="menu-item">
-        <div class="item-header">
-          <h4>Gurkha Rice</h4>
-          <span class="price">£3.50</span>
-        </div>
-        <p>Fine Basmati rice tempered with touch of garlic, and garnished with spring onion.</p>
-      </div>
-      <div class="menu-item">
-        <div class="item-header">
-          <h4>Gurkha Bread</h4>
-          <span class="price">£3.50</span>
-        </div>
-        <p>Flat bread with touch of Garlic, butter and mixed herbs.</p>
-      </div>
-      <div class="menu-item">
-        <div class="item-header">
-          <h4>Plain Basmati Rice</h4>
-          <span class="price">£3.00</span>
-        </div>
-        <p>Steamed fine Basmati rice.</p>
-      </div>
-      <div class="menu-item">
-        <div class="item-header">
-          <h4>Traditional Flat Bread</h4>
-          <span class="price">£3.00</span>
-        </div>
-        <p>Plain flat bread cooked in clay oven with touch of butter.</p>
-      </div>
-    </div>
-    
-    <div class="menu-category">
-      <h3>Side Dishes</h3>
-      <div class="menu-item">
-        <div class="item-header">
-          <h4>Jhaneko Dal</h4>
-        </div>
-        <p>Smokey red lentils tempered with garlic, ginger, tomato, chilies, and curry leaves.</p>
-        <div class="side-prices">
-          <span>Main: £8.95</span>
-          <span>Side: £5.25</span>
-        </div>
-      </div>
-      <div class="menu-item">
-        <div class="item-header">
-          <h4>Smokey Aubergine</h4>
-        </div>
-        <p>Aubergine smoked and mashed, tempered with garlic, ginger, tomato, and chilies.</p>
-        <div class="side-prices">
-          <span>Main: £8.95</span>
-          <span>Side: £5.25</span>
-        </div>
-      </div>
-      <div class="menu-item">
-        <div class="item-header">
-          <h4>Palungo Aloo</h4>
-        </div>
-        <p>Sautéed potatoes with light spices, baby spinach, dill, mint, and a touch of garlic and ginger.</p>
-        <div class="side-prices">
-          <span>Main: £8.95</span>
-          <span>Side: £5.25</span>
-        </div>
-      </div>
-      <div class="menu-item">
-        <div class="item-header">
-          <h4>Gurkha Potatoes</h4>
-          <span class="price">£3.50</span>
-        </div>
-        <p>Sautéed potatoes with light spices and spring onion.</p>
-      </div>
-      <div class="menu-item">
-        <div class="item-header">
-          <h4>Chips</h4>
-          <span class="price">£3.50</span>
-        </div>
-        <p>Crispy golden chips.</p>
-      </div>
-      <div class="menu-item">
-        <div class="item-header">
-          <h4>Dal Nauni Ghiu</h4>
-        </div>
-        <p>Black dal, kidney beans, and yellow dal blended with onion, tomato, ginger, and garlic; finished with butter and cream.</p>
-        <div class="side-prices">
-          <span>Main: £8.95</span>
-          <span>Side: £5.25</span>
-        </div>
-      </div>
-      <div class="menu-item">
-        <div class="item-header">
-          <h4>Chana Masala</h4>
-        </div>
-        <p>Chickpeas tempered with garlic, ginger, tomato, and chilies.</p>
-        <div class="side-prices">
-          <span>Main: £8.95</span>
-          <span>Side: £5.25</span>
-        </div>
-      </div>
-    </div>
-    
-    <div class="menu-category">
-      <h3>Indian Choices</h3>
-      <div class="indian-choice">
-        <div class="item-header">
-          <h4 class="indian-dish">Tikka Masala</h4>
-        </div>
-        <ul class="indian-options">
-          <li><span class="option-name">Mixed-Veg</span><span class="option-price">£8.95</span></li>
-          <li><span class="option-name">Paneer</span><span class="option-price">£9.95</span></li>
-          <li><span class="option-name">Chicken</span><span class="option-price">£10.95</span></li>
-          <li><span class="option-name">Lamb</span><span class="option-price">£12.50</span></li>
-          <li><span class="option-name">Fish</span><span class="option-price">£12.95</span></li>
-          <li><span class="option-name">Prawns</span><span class="option-price">£14.95</span></li>
+    <section class="cut course on-coal" id="kids-menu">
+      <div class="wrap">
+        <div data-slice><h2>Kids menu</h2></div>
+        <ul class="dishes-list kids">
+          <li><h3>Chicken Nuggets and Chips</h3><span class="price">£5.50</span><p>Fresh chunks of chicken in golden batter, served with chips and tomato sauce.</p></li>
+          <li><h3>Mini Fish and Chips</h3><span class="price">£6.00</span><p>Homemade battered white fish fillet with chips and tomato or tartar sauce.</p></li>
+          <li><h3>Kids Grilled Chicken and Chips</h3><span class="price">£6.00</span><p>Lightly marinated with herbs and spices, served with chips and tomato sauce.</p></li>
+          <li><h3>Da Gurkha Kids Curry and Rice</h3><span class="price">£7.00</span><p>Chicken in a sweet, creamy sauce of cashew nuts, cream, honey and butter, with plain basmati rice.</p></li>
+          <li><h3>Plain Flat Bread</h3><span class="price">£3.00</span><p>Served with a light spread of butter.</p></li>
+          <li><h3>Kids Vanilla Ice Cream</h3><span class="price">£3.00</span><p>Served in a small cup.</p></li>
+          <li class="book-link"><a href="/contact#booking"><h3>Book a table</h3><p>Online, or call us on 0151 949 0312. We are open Tuesday to Sunday, 16:00 to 22:00.</p></a></li>
         </ul>
       </div>
-      <div class="indian-choice">
-        <div class="item-header">
-          <h4 class="indian-dish">Korma</h4>
-        </div>
-        <ul class="indian-options">
-          <li><span class="option-name">Mixed-Veg</span><span class="option-price">£8.95</span></li>
-          <li><span class="option-name">Paneer</span><span class="option-price">£9.95</span></li>
-          <li><span class="option-name">Chicken</span><span class="option-price">£10.95</span></li>
-          <li><span class="option-name">Lamb</span><span class="option-price">£12.50</span></li>
-          <li><span class="option-name">Fish</span><span class="option-price">£12.95</span></li>
-          <li><span class="option-name">Prawns</span><span class="option-price">£14.95</span></li>
-        </ul>
-      </div>
-      <div class="indian-choice">
-        <div class="item-header">
-          <h4 class="indian-dish">Madras</h4>
-        </div>
-        <ul class="indian-options">
-          <li><span class="option-name">Mixed-Veg</span><span class="option-price">£8.95</span></li>
-          <li><span class="option-name">Paneer</span><span class="option-price">£9.95</span></li>
-          <li><span class="option-name">Chicken</span><span class="option-price">£10.95</span></li>
-          <li><span class="option-name">Lamb</span><span class="option-price">£12.50</span></li>
-          <li><span class="option-name">Fish</span><span class="option-price">£12.95</span></li>
-          <li><span class="option-name">Prawns</span><span class="option-price">£14.95</span></li>
-        </ul>
-      </div>
-      <div class="indian-choice">
-        <div class="item-header">
-          <h4 class="indian-dish">Viundaloo</h4>
-        </div>
-        <ul class="indian-options">
-          <li><span class="option-name">Mixed-Veg</span><span class="option-price">£8.95</span></li>
-          <li><span class="option-name">Paneer</span><span class="option-price">£9.95</span></li>
-          <li><span class="option-name">Chicken</span><span class="option-price">£10.95</span></li>
-          <li><span class="option-name">Lamb</span><span class="option-price">£12.50</span></li>
-          <li><span class="option-name">Fish</span><span class="option-price">£12.95</span></li>
-          <li><span class="option-name">Prawns</span><span class="option-price">£14.95</span></li>
-        </ul>
-      </div>
-    </div>
-    
-    <p class="menu-note">Da Gurkhas believe in fresh food served at the table, not in containers.</p>
-  </div>
-  
-  
-
-      <div class="menu-section" id="kids-menu" style="display: none;">
-    <h2>KIDS MENU</h2>
-    <div class="menu-category">
-      <h3>Kids Selections</h3>
-      <div class="menu-item">
-        <div class="item-header">
-          <h4>Chicken Nuggets &amp; Chips</h4>
-          <span class="price">£5.50</span>
-        </div>
-        <p>Fresh chunks of chicken in golden batter, served with chips and tomato sauce.</p>
-      </div>
-      <div class="menu-item">
-        <div class="item-header">
-          <h4>Mini Fish &amp; Chips</h4>
-          <span class="price">£6.00</span>
-        </div>
-        <p>Homemade battered white fish fillet, served with chips and your choice of tomato or tartar sauce.</p>
-      </div>
-      <div class="menu-item">
-        <div class="item-header">
-          <h4>Kids Grilled Chicken &amp; Chips</h4>
-          <span class="price">£6.00</span>
-        </div>
-        <p>Grilled chicken lightly marinated with herbs and spices, served with chips and tomato sauce.</p>
-      </div>
-      <div class="menu-item">
-        <div class="item-header">
-          <h4>Da Gurkha Kids Curry &amp; Rice</h4>
-          <span class="price">£7.00</span>
-        </div>
-        <p>Chicken pieces cooked with blended cashew nuts, cream, honey, and butter in a sweet, creamy sauce; served with plain basmati rice.</p>
-      </div>
-      <div class="menu-item">
-        <div class="item-header">
-          <h4>Plain Flat Bread</h4>
-          <span class="price">£3.00</span>
-        </div>
-        <p>Plain flatbread served with a light spread of butter.</p>
-      </div>
-      <div class="menu-item">
-        <div class="item-header">
-          <h4>Kids Vanilla Ice Cream</h4>
-          <span class="price">£3.00</span>
-        </div>
-        <p>Vanilla ice cream served in a small cup.</p>
-      </div>
-    </div>
-    <p class="menu-note">Da Gurkhas serve food fresh at the table, takeaway is not available.</p>
-  </div>
-  
-
-      <div class="menu-section" id="vegan" style="display: none;">
-        <h2>VEGAN MENU</h2>
-        <div class="menu-category">
-          <h3>Starters</h3>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Vegetables Furaulas</h4>
-              <span class="price">£5.00</span>
-            </div>
-            <p>Mixed vegetables with Nepalese street spices, mild mini balls topped with medium sauce.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Vegan Momo</h4>
-              <span class="price">£5.00</span>
-            </div>
-            <p>Crescent-shaped steamed dumplings filled with mixed vegetables; served with szechuan sauce.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Singada Chaat (Samosa)</h4>
-              <span class="price">£5.50</span>
-            </div>
-            <p>Pan-fried pastry filled with potatoes, peas, spices, and herbs; topped with a flavorful chickpea mixture.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Chana Chatpata</h4>
-              <span class="price">£5.00</span>
-            </div>
-            <p>Chickpeas tempered with garlic, ginger, tomato, and chilies served with salad.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Fulki (Pani Puri)</h4>
-              <span class="price">£5.00</span>
-            </div>
-            <p>Small, crispy, hollow pastry shells filled with spiced potatoes and chickpeas; dunked in spicy, tangy water.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Ramche Kerau Aloo</h4>
-              <span class="price">£5.00</span>
-            </div>
-            <p>Nepalese hot garlic sauce tempered with mixed peppers, peas, potatoes and served with salad leaves.</p>
-          </div>
-        </div>
-        <div class="menu-category">
-          <h3>Mains</h3>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Bariko Tarkari</h4>
-              <span class="price">£8.95</span>
-            </div>
-            <p>Hot garlic and tangy sauce with mixed vegetables kofta dish which consist of tomato, garlic, ginger and spring onion.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Palungo Aloo</h4>
-              <span class="price">£8.95</span>
-            </div>
-            <p>Baby spinach, mint, dill and potatoes with touch of onion garlic and ginger.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Smokey Aubergine</h4>
-              <span class="price">£8.95</span>
-            </div>
-            <p>Aubergine smoked and mashed, tempered with garlic, ginger, tomato, and chilies.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Mushroom Tama Aloo</h4>
-              <span class="price">£8.95</span>
-            </div>
-            <p>Medium hot sauce, chopped bamboo shoots, mushroom and potatoes with touch of dill and mint.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Jhaneko Dal</h4>
-              <span class="price">£8.95</span>
-            </div>
-            <p>Smokey lentil tempered with garlic, curry leaves and Nepalese tadka spices.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Vegan Sizzling Platter</h4>
-              <span class="price">£11.50</span>
-            </div>
-            <p>Chilli potatoes, mixed peppers, peas, cabbage, onion, ginger garlic, veg faraulas served in sizzling platter topped with salad.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Kerau Aloo Pepper</h4>
-              <span class="price">£8.95</span>
-            </div>
-            <p>Potatoes, green peas and peppers with touch of onion, garlic, and ginger served with medium sauce.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Dal, Bhat Tarkari</h4>
-              <span class="price">£11.95</span>
-            </div>
-            <p>Nepalese Vegetarian complete meal (lentil, mix veg and served with basmati rice).</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Chilli Mushroom</h4>
-              <span class="price">£9.00</span>
-            </div>
-            <p>Button mushroom cooked with Nepalese street spices, peppers, onions, hot garlic and sweet honey sauce.</p>
-          </div>
-        </div>
-        <div class="menu-category">
-          <h3>Rice and Breads</h3>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Gurkha Rice</h4>
-              <span class="price">£3.50</span>
-            </div>
-            <p>Fine Basmati rice tempered with touch of garlic, and garnished with spring onion.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Plain Basmati Rice</h4>
-              <span class="price">£3.00</span>
-            </div>
-            <p>Steamed fine Basmati rice.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Gurkha Bread</h4>
-              <span class="price">£3.50</span>
-            </div>
-            <p>Flat bread with touch of Garlic, olive oil and mixed herbs.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Flat Bread</h4>
-              <span class="price">£3.00</span>
-            </div>
-            <p>Plain flat bread cooked in clay oven with touch of olive oil.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Gurkha Potatoes</h4>
-              <span class="price">£3.50</span>
-            </div>
-            <p>Sautéed potatoes with light spices, spring onion.</p>
-          </div>
-          <div class="menu-item">
-            <div class="item-header">
-              <h4>Chips</h4>
-              <span class="price">£3.50</span>
-            </div>
-            <p>Crispy golden chips.</p>
-          </div>
-        </div>
-        <p class="menu-note">Takeaway is not available for hygiene reasons.</p>
-      </div>
-
     </section>
   </main>
-  <!-- Footer -->
-  <footer>
-    <p>&copy; Da Gurkha, Liverpool | All rights reserved.</p>
+
+  <footer class="site">
+    <div class="wrap">
+      <p>&copy; Da Gurkha, Liverpool</p>
+      <nav aria-label="Footer">
+        <a href="/menu">Menu</a>
+        <a href="/contact">Contact</a>
+        <a href="https://www.facebook.com/profile.php?id=61563020801861" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/gurkhasliverpool/" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+    </div>
   </footer>
 
-  <script src="/src/script.js"></script>
+  <script src="/src/home.js"></script>
+  <script src="/src/menu.js"></script>
 </body>
 </html>

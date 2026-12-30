@@ -1,8 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <link rel="preload" as="image" href="/content/food/hero.jpg">
-
     <!-- Basic Meta Tags -->
     <link rel="canonical" href="https://dagurkhafinedining.com/">
 
@@ -10,19 +8,24 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Da Gurkha | Where Liverpool Meets Nepal - Authentic Nepalese Cuisine</title>
+    <meta name="theme-color" content="#131010">
+    <link rel="preload" as="font" type="font/woff2" href="/font-family/Khand-600.woff2" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/font-family/Lekhana%20Regular.woff2" crossorigin>
+    <link rel="preload" as="image" type="image/webp" href="/content/home/khukuri.webp" media="(min-width: 761px)" fetchpriority="high">
+    <link rel="preload" as="image" type="image/webp" href="/content/home/khukuri-phone.webp" media="(max-width: 760px)" fetchpriority="high">
     <link rel="stylesheet" href="home.css">
     <link rel="icon" href="/content/fav-ico.ico" type="image/x-icon">
 
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Discover authentic Nepalese cuisine at Da Gurkha Fine Dining in Liverpool. Enjoy family recipes, legendary momos, and the rich flavors of Nepal.">
+    <meta name="description" content="Discover authentic Nepalese cuisine at Da Gurkha Fine Dining in Liverpool. Enjoy family recipes, legendary momos, and the rich flavours of Nepal.">
     <meta name="keywords" content="Nepalese cuisine, Da Gurkha, Liverpool restaurant, momos, Nepalese food, family recipes, authentic Nepalese">
     <meta name="author" content="Da Gurkha Fine Dining">
     <meta name="robots" content="index, follow">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:title" content="Da Gurkha | Where Liverpool Meets Nepal - Authentic Nepalese Cuisine">
-    <meta property="og:description" content="Discover authentic Nepalese cuisine at Da Gurkha Fine Dining in Liverpool. Enjoy family recipes, legendary momos, and the rich flavors of Nepal.">
+    <meta property="og:description" content="Discover authentic Nepalese cuisine at Da Gurkha Fine Dining in Liverpool. Enjoy family recipes, legendary momos, and the rich flavours of Nepal.">
     <meta property="og:url" content="https://dagurkhafinedining.com/">
     <meta property="og:image" content="https://dagurkhafinedining.com/content/food/Lamb%20sekuwa.jpeg">
     <meta property="og:type" content="website">
@@ -41,9 +44,9 @@
       "@context": "https://schema.org",
       "@type": "Restaurant",
       "name": "Da Gurkha Fine Dining",
-      "image": "https://dagurkhafinedining.com/content/restaurant-image.jpg",
-      "telephone": "+447392489058",
-      "email": "dagurkha@gmail.com",
+      "image": "https://dagurkhafinedining.com/content/inside/front.jpg",
+      "telephone": "+441519490312",
+      "email": "dagurkhafinedining@gmail.com",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "114 South Rd",
@@ -54,8 +57,8 @@
       },
       "url": "https://dagurkhafinedining.com/",
       "servesCuisine": "Nepalese",
-      "priceRange": "$$",
-      "openingHours": "Tu-Sa 16:00-22:00",
+      "priceRange": "££",
+      "openingHours": "Tu-Su 16:00-22:00",
       "sameAs": [
         "https://www.facebook.com/profile.php?id=61563020801861",
         "https://www.instagram.com/gurkhasliverpool/"
@@ -64,276 +67,136 @@
     </script>
 </head>
 <body>
-  <div id="loadingOverlay">
-    <div class="spinner"></div>
-  </div>
-  
-  
-  
+  <a class="skip-link" href="#food">Skip to content</a>
 
-    <header>
-        <a href="/contact" class="hidden-link">
-          <img class="momo-sticker" src="/content/logo.svg" alt="Logo" style="width: 65px;">
-        </a>
-        <nav>
-          <a href="/">Home</a>
-          <a href="/menu">Menu</a>
-          <a href="/contact">Contact</a>
-        </nav>
-        <div class="media">
-          <a href="https://www.facebook.com/profile.php?id=61563020801861" target="_blank">
-            <img src="/content/facebook.png" alt="Facebook" width="30px">
-          </a>
-          <a href="https://www.instagram.com/gurkhasliverpool/" target="_blank">
-            <img src="/content/instagram.png" alt="Instagram" width="30px">
-          </a>
-        </div>
-        <!-- Mobile Menu Icon (visible on mobile via CSS) -->
-        <div class="menu-icon">
-          <img src="/content/more.png" alt="Menu Icon" style="width:30px;">
-        </div>
-      </header>
-
-      <!-- Navigation Overlay -->
-  <div class="nav-overlay">
-    <span class="close-btn">&times;</span>
-    <nav>
-          <a href="/menu" class="hidden-link">
-                <img class="cannoli-sticker" src="/content/drop.ico.svg" alt="Cannoli" style="width: 75px;" >
-            </a>
-      <a href="/">Home</a>
-      <a href="/menu">Menu</a>
-      <a href="/contact">Contact</a>
+  <main id="main">
+    <!-- First screen: the knife cuts the name -->
+    <header class="hero">
+      <nav class="site-nav" aria-label="Main">
+      <div class="wrap">
+        <a href="/" aria-current="page">Home</a>
+        <a href="/menu">Menu</a>
+        <a href="/contact">Contact</a>
+        <span class="status"><strong data-status>Dine in with us</strong> <span data-open>Tuesday to Sunday</span></span>
+        <a class="social" href="https://www.facebook.com/profile.php?id=61563020801861" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M14 22v-8.2h2.9l.5-3.6H14V8c0-1.1.4-1.8 1.9-1.8h1.7V3c-.5-.1-1.5-.2-2.5-.2-2.9 0-4.8 1.7-4.8 4.8v2.6H7.2v3.6h3.1V22z"/></svg></a>
+        <a class="social" href="https://www.instagram.com/gurkhasliverpool/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a>
+      </div>
     </nav>
-  </div>
+      <!-- The knife cuts the name. Phones have their own, smaller version of the same scene -->
+      <div class="stage">
+        <h1 class="name" aria-label="Da Gurkha"><span class="top" aria-hidden="true">da gurkha</span><span class="low" aria-hidden="true">da gurkha</span></h1>
+        <picture>
+          <source media="(max-width: 760px)" srcset="/content/home/khukuri-phone.webp" width="1300" height="306">
+          <img class="knife" src="/content/home/khukuri.webp" alt="" width="2600" height="611" fetchpriority="high">
+        </picture>
+        <span class="slash" aria-hidden="true"></span>
+        <span class="glint" aria-hidden="true"></span>
+      </div>
+      <div class="wrap hero-foot">
+        <p>Nepalese restaurant and bar<br>on South Road, Waterloo</p>
+        <p class="now"><strong data-status>Dine in with us</strong> <span data-open>Tuesday to Sunday</span></p>
+        <div class="actions"><a class="btn" href="/contact#booking">Book a table</a><a class="btn btn-cream" href="/menu">See the menu</a></div>
+      </div>
+    </header>
 
-    <div class="hero-section">
-        <div class="hero-background"></div>
-        <div class="hero-overlay"></div>
-        <div class="hero-text">
-            <h1>Da Gurkha</h1>
-            <p class="tagline">
-                Where Liverpool Meets Nepal<br>
-                Family Recipes, Legendary Momos
-            </p>
-             <div class="hero-buttons">
-            <a href="/menu" class="button">View menu</a>
-            <a href="/contact#booking" class="button button-secondary">Book a table</a>
+    <section class="cut on-red food" id="food">
+      <div class="wrap">
+        <div class="section-head">
+          <div data-slice><h2>From the clay oven<br>and the curry pot</h2></div>
+          <p>Starters from £5.00 and main courses from £8.95, with a full vegan menu and a kids menu.</p>
         </div>
+        <ul>
+          <li><h3>Da Gurkha Sharing Platter</h3><span class="price">£12.95</span><p>Lamb chops, poleko chicken and king prawns from the clay oven</p></li>
+          <li><h3>Chicken Momo</h3><span class="price">£5.50</span><p>Steamed parcels with szechuan sauce</p></li>
+          <li><h3>House Special Lamb</h3><span class="price">£14.50</span><p>On the bone, slow cooked with mint, dill and baby spinach</p></li>
+          <li><h3>Grilled Lamb Chops</h3><span class="price">£13.50</span><p>Char-grilled in Nepalese herbs, served sizzling</p></li>
+          <li><h3>King Prawns Kosere</h3><span class="price">£16.95</span><p>Hot and sweet, with half a scotch bonnet</p></li>
+          <li><h3>Dal, Bhat Tarkari</h3><span class="price">£11.95</span><p>Lentils, mixed vegetables and basmati rice. Vegan</p></li>
+          <li><h3>Dhorpatton</h3><span class="price">from £9.95</span><p>Medium to hot curry with green chillies and fenugreek</p></li>
+          <li><h3>Lumbini</h3><span class="price">from £8.95</span><p>Very mild curry with cashew nuts, cream, honey and butter</p></li>
+        </ul>
+        <a class="btn btn-cream" href="/menu">See the full menu</a>
+      </div>
+    </section>
+
+    <section class="cut motto-room">
+      <div class="wrap">
+        <div data-slice><h2>“Better to die than be a coward”</h2></div>
+        <p>This is the motto of the Gurkhas, Nepalese soldiers known for their courage. The crossed khukuri over our door is their knife. Inside you will find a warm room, a full bar and food cooked the way it is done back home.</p>
+      </div>
+    </section>
+
+    <!-- Scores are from the restaurant's Tripadvisor page, December 2026: check them there from time to time -->
+    <section class="cut cut-up on-cream people">
+      <div class="wrap">
+        <div class="owner-photo" data-slice><img src="/content/home/owner-tall.webp" alt="The owner of Da Gurkha" width="1000" height="1082"></div>
+        <div class="owner-text">
+          <div data-slice><h2>A piece of Nepal on South Road</h2></div>
+          <p>Our owner grew up making Nepalese food the traditional way. When he moved to Liverpool he missed the flavours of home, so he opened Da Gurkha.</p>
+          <p>New to Nepalese food? Start with the momos, then share a curry and a warm Gurkha bread.</p>
+          <dl class="facts">
+            <div><dt>Eating in</dt><dd>Dine-in only, no takeaway</dd></div>
+            <div><dt>Vegan</dt><dd>A full menu, from momos to mains</dd></div>
+            <div><dt>Children</dt><dd>Kids meals from £5.50</dd></div>
+            <div><dt>Spice</dt><dd>From very mild to scotch bonnet hot</dd></div>
+          </dl>
         </div>
-    </div>
-
-    
-    <div class="our-food-section">
-        <h1>Our Food</h1>
-        <p class="food-description">
-          At Da Gurkha, we make real Nepalese food just like back home.
-        Try our famous Lamb Sekuwa, cooked with tasty spices, or enjoy our delicious momos.
-        Every dish is made with care to bring you the true flavors of Nepal.
-        </p>
-      
-        <div class="carousel-wrapper">
-          <button class="carousel-btn left-btn" id="prevBtn">&#10094;</button>
-          <div class="carousel">
-            <div class="carousel-container">
-              <div class="carousel-track">
-                <img src="/content/food/Lamb%20sekuwa.jpeg" alt="Lamb Sekuwa">
-                <img src="/content/food/side-view-casserole-with-sauces.jpg" alt="Mix Meat Platter">
-                <img src="/content/food/Mix%20meat%20platter.jpeg" alt="Mix Meat Platter">
-                <img src="/content/food/top-view-delicious-pakistan-meal-table.jpg" alt="Lamb Sekuwa">
-                <img src="/content/food/meat-soup-with-vegetables-served-with-onion-barberry-herbs.jpg" alt="Mix Meat Platter">
-                <img src="/content/food/side-view-chachochbili-stewed-chicken-with-garlic-onion-seasoning-greens-clay-dish.jpg" alt="Lamb Sekuwa">
-
-                <!-- <img src="/content/food/Ramche%20chicken.jpeg" alt="Ramche Chicken" class="no-zoom">
-                <img src="/content/food/Chicken%20momos.jpeg" alt="Chicken Momos" class="no-zoom">
-                <img src="/content/food/Pani%20puri.jpeg" alt="Pani Puri" class="no-zoom">
-                <img src="/content/food/Chicken%20furaulas.jpeg" alt="Chicken Furaulas" class="no-zoom"> -->
-              </div>
-              <div class="swipe-indicator">
-                <span class="arrow">&larr;</span>
-                <!-- <span class="swipe-text">Swipe</span> -->
-                <span class="arrow">&rarr;</span>
-              </div>
-                     
-            </div>
-          </div>
-          <button class="carousel-btn right-btn" id="nextBtn">&#10095;</button>
-        </div>
-      
-        <a href="/menu" class="button view-menu-btn">Explore Menu</a>
-      </div>
-
-
-<!-- New About Section -->
-<div class="about-section">
-    <!-- Block 1: About Our Team -->
-    <div class="about-block owner-staff">
-      <!-- Left: Text -->
-      <div class="about-text">
-        <h2>Our Team</h2>
-        <p>
-          At Da Gurkha, we believe in real, honest cooking. Our founder grew up making Nepalese food the traditional way. 
-          When he moved to Liverpool, he missed the flavors of home, so he decided to bring a piece of Nepal here. 
-          Today, our team continues his passion, using fresh ingredients and classic recipes to share the true taste of Nepal with everyone.</p>
-      </div>
-      <!-- Right: Vertical Image -->
-      <div class="about-image">
-        <img src="/content/owner2.jpeg" alt="Our Team at Da Gurkha">
-      </div>
-    </div>
-    <hr class="hr-line">
-    <!-- Block 2: About the Restaurant -->
-    <div class="about-block restaurant-info">
-      <!-- Left: Vertical Image -->
-      <div class="about-image">
-        <img src="/content/inside/rich.jpeg" alt="Da Gurkha Restaurant">
-      </div>
-      <!-- Right: Text -->
-      <div class="about-text">
-        <h2>About Da Gurkha</h2>
-        <p>
-          Da Gurkha is a place to experience real Nepalese food in a warm and welcoming setting. 
-          We use fresh ingredients and traditional recipes to bring out the best flavors in every dish. 
-          It’s authentic, flavorful and made with care, just like home.
-          Whether you come with friends, for a special date, or just to enjoy a meal on your own, you'll always feel welcome here.
-        </p>
-      </div>
-    </div>
-  </div>
-  
-
-
-  <div class="reviews-section">
-    <h1>What People Say About Us</h1>
-    <div class="reviews-carousel-wrapper">
-      <button class="carousel-btn prev-btn" id="reviewsPrevBtn">&#10094;</button>
-      <div class="reviews-carousel">
-        <div class="reviews-track">
-          <div class="review-item">
-            <p class="review-stars">★★★★★</p>
-            <p class="review-text">"The best momos I've ever tasted! The chili sauce is perfectly spiced - an absolute must-try."</p>
-            <p class="review-author">- John D.</p>
-          </div>
-          <div class="review-item">
-            <p class="review-stars">★★★★★</p>
-            <p class="review-text">"Authentic Himalayan flavors that transport you to the mountains. The lamb sekuwa is incredible!"</p>
-            <p class="review-author">- Michael T.</p>
-          </div>
-          <div class="review-item">
-            <p class="review-stars">★★★★★</p>
-            <p class="review-text">"A true taste of Nepal in Liverpool. The Chicken Poleko and Gurkha Rice are family favorites!"</p>
-            <p class="review-author">- Sarah P.</p>
-          </div>
-          <div class="review-item">
-            <p class="review-stars">★★★★☆</p>
-            <p class="review-text">"Cozy atmosphere with friendly service. Their sharing platter is a wonderful introduction to Nepalese cuisine."</p>
-            <p class="review-author">- Liam C.</p>
-          </div>
-          <div class="review-item">
-            <p class="review-stars">★★★★★</p>
-            <p class="review-text">"The soup momos are divine! Can't wait to bring all my friends here!"</p>
-            <p class="review-author">- Jessica F.</p>
-          </div>
-          <div class="review-item">
-            <p class="review-stars">★★★★★</p>
-            <p class="review-text">"Every dish tells a story of tradition. The chef's lamb special is a masterpiece of flavors!"</p>
-            <p class="review-author">- David B.</p>
-          </div>
-          <div class="review-item">
-            <p class="review-stars">★★★★★</p>
-            <p class="review-text">"I love the unique mix of flavors at Da Gurkha. The food is a delightful blend of tradition and modern taste!"</p>
-            <p class="review-author">- Emily R.</p>
-          </div>
-          <div class="swipe-indicator">
-            <span class="arrow">&larr;</span>
-            <!-- <span class="swipe-text">Swipe</span> -->
-            <span class="arrow">&rarr;</span>
-          </div>
+        <div class="reviews">
+          <p class="score"><strong>4.7</strong><span>out of 5<br>on Tripadvisor</span></p>
+          <p>More than 650 people have reviewed us, and over 500 of them rated us excellent.</p>
+          <dl class="scores">
+            <div style="--score: 96%"><dt>Food</dt><dd>4.8</dd></div>
+            <div style="--score: 96%"><dt>Service</dt><dd>4.8</dd></div>
+            <div style="--score: 92%"><dt>Value</dt><dd>4.6</dd></div>
+            <div style="--score: 90%"><dt>Atmosphere</dt><dd>4.5</dd></div>
+          </dl>
+          <a class="btn btn-cream" href="https://www.tripadvisor.co.uk/Restaurant_Review-g8416751-d5598210-Reviews-Da_Gurkha_Fine_Dining-Waterloo_Merseyside_England.html" target="_blank" rel="noopener">Read the reviews</a>
         </div>
       </div>
-      <button class="carousel-btn next-btn" id="reviewsNextBtn">&#10095;</button>
-    </div>
-    <p class="more-reviews-link">
-      <a href="https://www.tripadvisor.co.uk/Restaurant_Review-g8416751-d5598210-Reviews-Da_Gurkha_Fine_Dining-Waterloo_Merseyside_England.html" class="button view-menu-btn" target="_blank">Tripadvisor reviews</a>
-    </p>
-  </div>
-  
+    </section>
 
-     <!-- New info section: Address, Contact, Opening Hours -->
-     <div class="info-section">
-        <div class="info-container">
-            <div class="info-box">
-                <div class="icon-fix">
-                <div class="icon-wrapper">
-                    <img src="/content/location.png" alt="Location Icon">
-                  </div>
-                  <div class="text-fix">
-                <h2>Address</h2>
-                <p>
-                  <a href="https://www.google.com/maps/place/Da+Gurkha+Fine+Dining/@53.4758139,-3.0304328,15.5z/data=!4m6!3m5!1s0x487b246414038c41:0xdbed926f0e8c5542!8m2!3d53.47565!4d-3.024026!16s%2Fg%2F1pxq64y1c" target="_blank" >
-                    114 South Rd, Waterloo,<br>
-                    Liverpool L22 0ND
-                  </a>
-                </p>
+    <section class="cut on-coal visit">
+      <div class="wrap">
+        <div>
+          <div class="crossed" aria-hidden="true"><img src="/content/home/khukuri-small.webp" alt="" width="1000" height="235" loading="lazy"><img src="/content/home/khukuri-small.webp" alt="" width="1000" height="235" loading="lazy"></div>
+          <h2><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Da+Gurkha+Fine+Dining,+114+South+Road,+Waterloo,+Liverpool+L22+0ND" target="_blank" rel="noopener">114 South&nbsp;Road, Waterloo</a></h2>
+          <dl class="details">
+            <dt>Open</dt><dd>Tuesday to Sunday, 16:00 to 22:00</dd>
+            <dt>Closed</dt><dd>Monday</dd>
+            <dt>Phone</dt><dd><a href="tel:+441519490312">0151 949 0312</a></dd>
+            <dt>Email</dt><dd><a href="mailto:dagurkhafinedining@gmail.com">dagurkhafinedining@gmail.com</a></dd>
+          </dl>
+        </div>
+        <div>
+          <blockquote class="review-line">“Curry is king, highlight of our night.”</blockquote>
+          <p><a href="https://confidentials.com/liverpool/da-gurkha-review-south-road-waterloo-nepalese-liverpool" target="_blank" rel="noopener">Confidentials Liverpool</a>, 2014. <span class="keep">Rated 17.5 out of 20</span></p>
+          <form class="quick" action="/contact#booking" method="get">
+            <h3>Table for dinner</h3>
+            <div class="fields">
+              <label for="c-date">Date<input id="c-date" type="date" name="date" required></label>
+              <label for="c-time">Time<select id="c-time" name="time"><option>16:00</option><option>16:15</option><option>16:30</option><option>16:45</option><option>17:00</option><option>17:15</option><option>17:30</option><option>17:45</option><option>18:00</option><option>18:15</option><option>18:30</option><option>18:45</option><option selected>19:00</option><option>19:15</option><option>19:30</option><option>19:45</option><option>20:00</option><option>20:15</option><option>20:30</option><option>20:45</option><option>21:00</option><option>21:15</option><option>21:30</option><option>21:45</option><option>22:00</option></select></label>
+              <label for="c-people">People<input id="c-people" type="number" name="people" min="1" max="20" value="2" required></label>
             </div>
-            </div>
-              </div>
-              
-  
-              <div class="info-box">
-                <div class="icon-fix">
-                    <div class="icon-wrapper">
-                        <img src="/content/ico-phone.png" alt="Phone Icon">
-                    </div>
-                    <div class="text-fix">
-                        <h2>Contact us</h2>
-                        <p>
-                            <a href="tel:0151 949 0312">0151 949 0312</a><br>
-                            <a href="mailto:dagurkhafinedining@gmail.com">dagurkhafinedining@gmail.com</a>
-                        </p>
-                    </div>
-                </div>
-            </div>
-  
-            <div class="info-box">
-                <div class="icon-fix">
-                    <div class="icon-wrapper">
-                        <img src="/content/clock.png" alt="Clock Icon">
-                    </div>
-                    <div class="text-fix">
-                        <h2>Opening Hours</h2>
-                        <p>
-                            Tue - Sun: 16:00 - 22:00<br>
-                            Mon: Closed
-                        </p>
-                    </div>
-                </div>
-            </div>
-
-    </div>
+            <button class="btn" type="submit">Continue booking</button>
+            <p>You add your name and phone number on the next page.</p>
+          </form>
+        </div>
       </div>
-      <!-- End info section -->
+    </section>
+  </main>
 
-<!-- New Map Section -->
-<div class="map-section">
-    <!-- <h2 class="map-title">location</h2> -->
-    <div class="map-container">
-      <iframe
-        src="https://www.google.com/maps?q=Da+Gurkha+Fine+Dining,+114+South+Rd,+Waterloo,+Liverpool+L22+0ND&output=embed"
-        style="border:0;" 
-          allowfullscreen="" 
-          loading="eager">
-      </iframe>
+  <footer class="site">
+    <div class="wrap">
+      <p>&copy; Da Gurkha, Liverpool</p>
+      <nav aria-label="Footer">
+        <a href="/menu">Menu</a>
+        <a href="/contact">Contact</a>
+        <a href="https://www.facebook.com/profile.php?id=61563020801861" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/gurkhasliverpool/" target="_blank" rel="noopener">Instagram</a>
+      </nav>
     </div>
-  </div>
-  
-  <!-- Footer -->
-  <footer>
-    <p>&copy; Da Gurkha, Liverpool | All rights reserved.</p>
-</footer>
-  
+  </footer>
 
-    <script src="/src/script.js"></script>
-
+  <script src="/src/home.js"></script>
 </body>
 </html>

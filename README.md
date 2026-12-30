@@ -47,7 +47,7 @@ DagGurkhaLiverpool/
 │   └── server.js        # Express server: page routes, contact/booking form, QR ordering
 ├── public/              # HTML pages, CSS, fonts, images (content/), sitemap.xml
 ├── src/
-│   ├── script.js        # Navigation, carousels, form toggle and submit
+│   ├── script.js        # Contact page: form toggle and submit
 │   ├── order.js         # QR ordering page logic
 │   └── generate_qr.js   # Makes the QR code image
 └── package.json
